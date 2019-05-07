@@ -1,4 +1,4 @@
-Welcome to the DisasterSimulator wiki!
+## Welcome to the Disaster Simulator wiki!
 
 ### Topics
 - [Setting Environment](https://github.com/smart-pucrs/DisasterSimulator/wiki/Setting-environment)
