@@ -20,6 +20,7 @@ The location where before was 'Add Configurations' should now be 'start_system'.
 
 ### Output explanation
 First of all the simulation needs to create and configure an environment to run the Python script. Since it will always try to install the dependencies, the first time will show a lot of packages being installed if none were installed, the next time you run the simulation you should see a lot of messages saying that the requirement is already satisfied, it means that the dependency is installed in the interpreter that the simulation is using. None of the messages are errors, just messages that can be ignored.
+
 After the environment is ready to use, the simulation will start both the servers, each one will prompt a message with its URL, it is not an error and can be ignored as well.
 The outputs can be seen in both the terminal and in the PyCharm IDE terminal.
 
