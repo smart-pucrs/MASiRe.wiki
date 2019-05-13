@@ -1,5 +1,10 @@
 ## Configuring the virtual environment
 
+== Run the Disaster Simulator
+After having the environment configured, you can run the simulation in a terminal at the root of this project directory, just type the following command in the terminal:
+
+`python3 start_system.py <server-configuration-file>.json`
+
 ### PyCharm
 To configure the project in pycharm:
 - Click on the add settings button in the upper right corner of the IDE.
