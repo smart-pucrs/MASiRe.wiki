@@ -1,4 +1,4 @@
-### There are two kinds of parameters to the simulation, the essential ones and the customizable
+There are two kinds of parameters to the simulation, the essential ones and the customizable
 
 #### Essential
 This parameter is necessary to run the simulation and will not work without it.
