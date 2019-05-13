@@ -11,9 +11,10 @@ To configure the project in pycharm:
 - Click Add Configuration '(+)'
 - Click in python
 - In Script path, choose the file 'start_system', located at the root of the project
-- In Parameters, enter the minimum parameters to run the project, "-conf <configuratuon_file>", files/config.json default.
+- In Parameters, enter the minimum parameters to run the project, -conf '<configuratuon_file>', files/config.json default.
 - Click in Apply and ok.
-Now, just run the start_system file
+
+Now, just run the 'start_system' file
 
 ### Technologies
 
