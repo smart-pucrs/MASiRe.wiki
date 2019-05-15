@@ -59,3 +59,31 @@ After connect the agent with the Simulator, the API return the initial perceptio
 - **"Token is not a string":** The token sent is not a string.
 - **"Token not registered":** The token submitted was not previously registered.
 - **"Simulation is not online":** The simulator has not started yet.
+
+### send_job:
+Command to send a job for a specific agent.
+
+**Type:** POST
+```
+    {
+      "token": < token >,
+      "action": < action name >,
+      "parameters": [ <p1> ] or [ <p1> , <p2> ]
+    }
+```
+**Return:**
+After add the job, the API return a notification of the process.
+```
+        {
+          "job_delivered": True or False,
+          if success:
+             "time": < time until the time_ended is called >
+          else:
+             "message": < message >
+        }
+```
+**Messages:**
+- **"Simulation already finished":** The simulator already finished.
+- **"Simulation still receiving connections":** The simulation still receiving connections until the wait time end.
+- **"Token not registered":** The sent token is not registered in the simulator.
+- **"The agent has already sent a job":** The agent can only send one job per step.
