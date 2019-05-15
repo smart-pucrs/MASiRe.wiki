@@ -15,8 +15,7 @@ After sent a command, a json file is sent back to the agent informing the agent'
 ### connect_agent :
 First command to connect to server. This command can only be sent until the API wait time expires.Return a string containing the token agent.
 
-Type: **POST**
-***
+**Type:** POST
 ```
 {
       "name": "example_name",
@@ -25,26 +24,38 @@ Type: **POST**
 }
 ```
 The minimum required information is the **name** of the agent.
+
 **Return:**
-If the agent connects without problems:
+After try to connect the agent, the API return a result of the operation in a json file.
 ```
         {
-          "can_connect": True,
-          "data": < agent token >
+          "can_connect": True or False,
+          <"data": agent_token> or <"message": message>
         }
 ```
-
-Else:
-
-```
-        {
-          "can_connect": False
-          "message": < message >
-        }  
-```
-
 **Messages:**
 - **"Agent already connected"**: The sent token is already registered in the API.
 - **"Time is up"**: The period to connect agents already ended.
 - **"All possible"**: The simulator reached the maximum capacity. 
 
+### validate_agent:
+After connect a agent, the agent needs to validate the token to receive the agent's initial perceptions.
+
+**Type:** POST
+```
+      "<token>"
+``` 
+**Return:**
+
+After connect the agent with the Simulator, the API return the initial perceptions and the duration of each step, all this in the agent_response:
+```
+        {
+          "agent_response": agent_response,
+          if some error occur:
+              "message": message
+        }
+```
+**Messages:**
+- **"Token is not a string":** The token sent is not a string.
+- **"Token not registered":** The token submitted was not previously registered.
+- **"Simulation is not online":** The simulator has not started yet.
