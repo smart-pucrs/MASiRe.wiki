@@ -17,26 +17,29 @@ First command to connect to server. This command can only be sent until the API 
 
 **Type:** POST
 ```
-{
-      "name": "example_name",
-      "<attribute>": <data>,
-      ...
-}
+       {
+              "name": "example_name",
+              "<attribute>": <data>,
+              ...
+       }
 ```
 The minimum required information is the **name** of the agent.
 
 **Return:**
-After try to connect the agent, the API return a result of the operation in a json file.
 ```
         {
-          "can_connect": True or False,
-          <"data": agent_token> or <"message": message>
+              "can_connect": Boolean,
+              "data": String,
+              "message": String
         }
 ```
-**Messages:**
-- **"Agent already connected"**: The sent token is already registered in the API.
-- **"Time is up"**: The period to connect agents already ended.
-- **"All possible"**: The simulator reached the maximum capacity. 
+- **can_connect:**  "true" if the agent can connect, otherwise "false". 
+- **data:** <token> if the agent connected, otherwise a empty string.
+- **message:**
+    - **"Agent already connected"**: The sent token is already registered in the API.
+    - **"Time is up"**: The period to connect agents already ended.
+    - **"All possible"**: The simulator reached the maximum capacity.
+    - **""**: Nothing wrong occurred.
 
 ### validate_agent:
 After connect a agent, the agent needs to validate the token to receive the agent's initial perceptions.
@@ -50,43 +53,52 @@ After connect a agent, the agent needs to validate the token to receive the agen
 After connect the agent with the Simulator, the API return the initial perceptions and the duration of each step, all this in the agent_response:
 ```
         {
-          "agent_response": agent_response,
-          if some error occur:
-              "message": message
+              "agent_connected": Boolean,
+              "info": Dictionary,
+              "time": Int,
+              "message": String
         }
 ```
-**Messages:**
-- **"Token is not a string":** The token sent is not a string.
-- **"Token not registered":** The token submitted was not previously registered.
-- **"Simulation is not online":** The simulator has not started yet.
+- **agent_connected:** "true" if the agent was connected, otherwise "false".
+- **info:** The initial perceptions of the simulation if the agent connected, otherwise a empty dictionary.
+- **time:** The time left until the simulation start to process the steps if agent connected, otherwise the value "0".
+- **Messages:**
+    - **"Token is not a string":** The token sent is not a string.
+    - **"Token not registered":** The token submitted was not previously registered.
+    - **"Simulation is not online":** The simulator has not started yet.
+    - **"":** Nothing wrong occurred.
 
 ### send_job:
 Command to send a job for a specific agent.
 
 **Type:** POST
 ```
-    {
-      "token": < token >,
-      "action": < action name >,
-      "parameters": [ <p1> ] or [ <p1> , <p2> ]
-    }
+       {
+              "token": String,
+              "action": String,
+              "parameters": List
+       }
 ```
+- **token:** The token given by the API.
+- **action:** A action listed in [Actions].
+- **parameters:** The parameters of action.
 **Return:**
 After add the job, the API return a notification of the process.
 ```
         {
-          "job_delivered": True or False,
-          if success:
-             "time": < time until the time_ended is called >
-          else:
-             "message": < message >
+              "job_delivered": Boolean,
+              "time": Int
+              "message": String
         }
 ```
-**Messages:**
-- **"Simulation already finished":** The simulator already finished.
-- **"Simulation still receiving connections":** The simulation still receiving connections until the wait time end.
-- **"Token not registered":** The sent token is not registered in the simulator.
-- **"The agent has already sent a job":** The agent can only send one job per step.
+- **job_delivered:** "true" if the job was sent.
+- **time:** The time left until the simulation start to process the new step if the job was sent, otherwise the value "0".
+- **Messages:**
+    - **"Simulation already finished":** The simulator already finished.
+    - **"Simulation still receiving connections":** The simulation still receiving connections until the wait time end.
+    - **"Token not registered":** The sent token is not registered in the simulator.
+    - **"The agent has already sent a job":** The agent can only send one job per step.
+    - **"":** Nothing wrong occurred.
 ### get_job:
 Command to get a result job of the last step process by the simulator.
 
@@ -97,21 +109,19 @@ Command to get a result job of the last step process by the simulator.
 **Return:**
 ```
         {
-           if success:
-              "simulation_state": <simulation state>
-           else:
-              "response": False,
-              "message": message
+              "simulation_state": Dictionary,
+              "response": Boolean,
+              "message": String
         }
 ```
-The simulation state contains the action agent result, the current event in the simulation and the pending event.
-
-**Messages:**
-- **"Simulation already finished":** The simulator already finished.
-- **"Simulation ended":** The simulation ended.
-- **"Token not registered":** The sent token is not registered in the simulator.
-- **"No data from simulation":** The simulation has not processed any steps yet.
-
+- **simulation_state:** A dictionary containing the result of the action agent(**"action_results"**), the current and pending event of the simulator(**"current_event"** and **"pending_event"**).
+- **response:** "true" if nothing wrong occurred, otherwise "false".
+- **Messages:**
+    - **"Simulation already finished":** The simulator already finished.
+    - **"Simulation ended":** The simulation ended.
+    - **"Token not registered":** The sent token is not registered in the simulator.
+    - **"No data from simulation":** The simulation has not processed any steps yet.
+    - **"":** Nothing wrong occurred.
 ### time_ended:
 Command to make the simulator process all jobs sent.
 
