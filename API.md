@@ -87,3 +87,36 @@ After add the job, the API return a notification of the process.
 - **"Simulation still receiving connections":** The simulation still receiving connections until the wait time end.
 - **"Token not registered":** The sent token is not registered in the simulator.
 - **"The agent has already sent a job":** The agent can only send one job per step.
+### get_job:
+Command to get a result job of the last step process by the simulator.
+
+**Type:** POST
+```
+    "<token>"
+```
+**Return:**
+```
+        {
+           if success:
+              "simulation_state": <simulation state>
+           else:
+              "response": False,
+              "message": message
+        }
+```
+The simulation state contains the action agent result, the current event in the simulation and the pending event.
+
+**Messages:**
+- **"Simulation already finished":** The simulator already finished.
+- **"Simulation ended":** The simulation ended.
+- **"Token not registered":** The sent token is not registered in the simulator.
+- **"No data from simulation":** The simulation has not processed any steps yet.
+
+### time_ended:
+Command to make the simulator process all jobs sent.
+
+**Type:** GET
+
+**Return:**
+
+The API return a empty string.
