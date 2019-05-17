@@ -8,6 +8,29 @@ After this, the simulation will wait for process the step, controlled by the API
 
 When API send the jobs to process, the Simulator take every action and handle one by one, put every result in a list of actions results, formatting to json file and send back to the API.
 
+## Events
+
+The simulation have, in the current version, the events listed below:
+
+- [**Flood**](https://github.com/smart-pucrs/DisasterSimulator/wiki/Simulator#flood)
+- [**Victim**](https://github.com/smart-pucrs/DisasterSimulator/wiki/Simulator#victim)
+- [**Photo**] (https://github.com/smart-pucrs/DisasterSimulator/wiki/Simulator#photo)
+- [**Water sample**](https://github.com/smart-pucrs/DisasterSimulator/wiki/Simulator#water-sample)
+
+### Flood
+The Flood is the main event of the simulation because is responsible to generate the victims,photos and samples water. When a Flood is create, a list of nodes is put as his attribute, defining that area as flood area.
+Only boats and drone can move in a flood area.
+
+### Victim
+The victims is create when a flood or photo is create. They have a life time and size generate randomly by the configuration file.
+
+### Photo
+Created when a flood begins, it have a list of victims what can only be visible if a agent analyzes it. 
+
+### Water sample
+Created when a flood begins, can be collected by the agent and deliver to the CDM.
+
+
 ## Actions
 The Actions available in the current version of the simulator are:
 - [**pass**](https://github.com/smart-pucrs/DisasterSimulator/wiki/Simulator#pass)
