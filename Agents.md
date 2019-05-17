@@ -19,13 +19,12 @@ Move the agent on the map. As parameters, requires a list with the latitude and 
 | [ latitude , longitude ] | [ Float , Float ] | Coordinate x and y of the destination |
 | [ facility ] | [ String ] | The facility destination |
 
-Can return a error message.
+This action can throw a error.
 
-| Error | Message |
-|:---:|:---:|
-| Failed_wrong_param | Less than 1 or more than 2 parameters were given |
-| Failed_wrong_param | Unknown Facility |
-| Failed_insufficient_battery | Not enough battery to complete this step |
+| Error |
+|:---:|
+| Failed_wrong_param |
+| Failed_insufficient_battery |
 
 ### photograph
 Take a photo of a flood area.
@@ -34,36 +33,39 @@ Take a photo of a flood area.
 | :---: | :---: | :---: |
 | [] | empty | Do not receive parameters |
 
-Can return a error message.
+This action can throw a error.
 
-| Error | Message |
-| :---: | :---: |
-| Failed_wrong_param | Parameters were given |
-| Failed_location | The agent is not in a location with a photograph event |
+| Error |
+| :---: |
+| Failed_wrong_param |
+| Failed_location |
 
 ### rescue_victim
 Get a victim in the current location. The victim is inserted in the physical storage of the agent.
+This action can throw a error.
 
-| Error | Message |
-|:---:|:---:|
-| Failed_wrong_param | Parameters were given |
-| Failed_location | No victim by the given location is known |
+| Error |
+|:---:|
+| Failed_wrong_param | 
+| Failed_location |
 
 ### analyze_photo
 Analyze all photos in the virtual storage of the agent. If the photo have a victim, she becomes known.
+This action can throw a error.
 
-| Error | Message |
-| :---: | :---: |
-| Failed_wrong_param | Parameters were given |
-| Failed_item_amount | The agent has no photo to analyze |
+| Error |
+| :---: |
+| Failed_wrong_param |
+| Failed_item_amount |
 
 ### collect_water
 Collect a sample water in the current location.
+This action can throw a error.
 
-| Error | Message |
-|:---:|:---:|
-| Failed_wrong_param | Parameters were given |
-| Failed_location | The agent is not in a location with a water sample |
+| Error |
+|:---:|
+| Failed_wrong_param |
+| Failed_location | 
 
 ### deliver_physical
     
@@ -72,13 +74,24 @@ Collect a sample water in the current location.
 | [ type ] | String | type of the physical object to deliver |
 | [ type , amount] | [ String , Int ] | type of the physical object to deliver and the amount |
 
-| Error | Message |
+This action can throw a error.
+
+| Error |
+|:---:|
+| Failed_wrong_param |
+| Failed_location |
+| Failed_item_amount |
+| Failed_unknown_item |
+| Failed_invalid_kind |
+
+| Error | Meaning |
 |:---:|:---:|
-| Failed_wrong_param | Less than 1 or more than 2 parameters were given |
-| Failed_location | The agent is not located at the CDM |
-| Failed_item_amount | The agents has no victims or water samples to deliver |
-| Failed_unknown_item | No physical item with this ID is stored |
-| Failed_invalid_kind | Invalid item to deliver |
-| Failed_item_amount | The given amount is less than 1 |
-| Failed_item_amount | The given amount is greater than what the agent is capable of carrying | 
-| Failed_unknown_item | No item by the given name is known |
+| Failed_wrong_param |
+| Failed_location |
+| Failed_item_amount |
+| Failed_unknown_item |
+| Failed_invalid_kind |
+| Failed_unknown_facility |
+| Failed_no_route |
+| Failed_capacity |
+| Failed_no_social_asset |
