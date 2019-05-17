@@ -1,3 +1,10 @@
+This page contains the information about the agent and how it operates in the simulation environment.
+## Topics
+
+- [**Agent Structure**](https://github.com/smart-pucrs/DisasterSimulator/wiki/Agents#AgentStructure)
+- [**Roles**](https://github.com/smart-pucrs/DisasterSimulator/wiki/Agents#Roles)
+- [**Actions**](https://github.com/smart-pucrs/DisasterSimulator/wiki/Agents#Actions)
+
 ## Agent Structure
 The agent structure contains this format:
 
@@ -135,12 +142,12 @@ This action can throw a error.
 
 ### deliver_physical
 
-Action that deliver a physical item (victims or water samples). You can call it without passing the amount of the item to deliver, but only one item will be removed.
+Action that deliver a physical object (victims or water samples). You can call it without passing the amount of the object to deliver, but only one object will be removed.
 
 | Parameters | Type | Meaning |
 |:---:|:---:|:---:|
-| [ type ] | String | type of the physical object to deliver |
-| [ type , amount] | [ String , Int ] | type of the physical object to deliver and the amount |
+| [ [ item_type ] ] | String | type of the physical object to deliver |
+| [ [ item_type , amount] | [ String , Int ] | type of the physical object to deliver and the amount |
 
 This action can throw a error.
 
@@ -154,7 +161,7 @@ This action can throw a error.
 
 ### deliver_virtual
 
-Action that deliver a virtual item (photo). You can call it without passing the amount of the item to deliver, but only one item will be removed.
+Action that deliver a virtual object (photo). You can call it without passing the amount of the object to deliver, but only one object will be removed.
 
 | Parameters | Type | Meaning |
 |:---:|:---:|:---:|
