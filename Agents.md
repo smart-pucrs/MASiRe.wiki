@@ -68,7 +68,9 @@ This action can throw a error.
 | [Failed_location](https://github.com/smart-pucrs/DisasterSimulator/wiki/Agents#errors) | 
 
 ### deliver_physical
-    
+
+Action that deliver a physical item (victims or water samples). You can call it without passing the amount of the item to deliver, but only one item will be removed.
+
 | Parameters | Type | Meaning |
 |:---:|:---:|:---:|
 | [ type ] | String | type of the physical object to deliver |
@@ -83,6 +85,64 @@ This action can throw a error.
 | [Failed_item_amount](https://github.com/smart-pucrs/DisasterSimulator/wiki/Agents#errors) |
 | [Failed_unknown_item](https://github.com/smart-pucrs/DisasterSimulator/wiki/Agents#errors) |
 | [Failed_invalid_kind](https://github.com/smart-pucrs/DisasterSimulator/wiki/Agents#errors) |
+
+### deliver_virtual
+
+Action that deliver a virtual item (photo). You can call it without passing the amount of the item to deliver, but only one item will be removed.
+
+| Parameters | Type | Meaning |
+|:---:|:---:|:---:|
+| [ item_type ] | [ String ] | type of the virtual object to deliver |
+| [ item_type , amount ] | [ String , Int ] | type of the virtual object to deliver and amount |
+
+This action can throw a error.
+
+|Error|
+|:---|
+| [Failed_wrong_param](https://github.com/smart-pucrs/DisasterSimulator/wiki/Agents#errors) |
+| [Failed_location](https://github.com/smart-pucrs/DisasterSimulator/wiki/Agents#errors) |
+| [Failed_item_amount](https://github.com/smart-pucrs/DisasterSimulator/wiki/Agents#errors) | 
+| [Failed_unknown_item](https://github.com/smart-pucrs/DisasterSimulator/wiki/Agents#errors) |
+| [Failed_invalid_kind](https://github.com/smart-pucrs/DisasterSimulator/wiki/Agents#errors) |
+
+### search_social_asset
+This action search a social asset closes to the agent. If founded, the social asset is inserted in the physical storage.
+
+| Parameters | Type | Meaning |
+|:---:|:---:|:---:|
+| [ profession ] | [ String ] | The profession of social asset to search |
+
+This action can throw a error.
+
+| Error |
+| :--- |
+| [Failed_wrong_param](https://github.com/smart-pucrs/DisasterSimulator/wiki/Agents#errors) |
+| [Failed_no_social_asset](https://github.com/smart-pucrs/DisasterSimulator/wiki/Agents#errors) |
+
+### get_social_asset
+
+This action can throw a error.
+
+| Error |
+| :--- |
+| [Failed_wrong_param](https://github.com/smart-pucrs/DisasterSimulator/wiki/Agents#errors) |
+| [Failed_invalid_kind](https://github.com/smart-pucrs/DisasterSimulator/wiki/Agents#errors) |
+| [Failed_no_social_asset](https://github.com/smart-pucrs/DisasterSimulator/wiki/Agents#errors) |
+
+### charge
+This action fully charges the agent battery. Can only be called in the CDM.
+
+| Parameters | Type | Meaning |
+| :---: | :---: | :---: |
+| [] | empty | Do not receive parameters |
+
+
+This action can throw a error.
+
+| Error |
+|:---|
+| [Failed_wrong_param](https://github.com/smart-pucrs/DisasterSimulator/wiki/Agents#errors) |
+| [Failed_location](https://github.com/smart-pucrs/DisasterSimulator/wiki/Agents#errors) |
 
 ### Errors
 
