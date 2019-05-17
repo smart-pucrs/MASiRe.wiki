@@ -66,6 +66,7 @@ The Actions available in the current version of the simulator are:
 - [**deliver_virtual**](https://github.com/smart-pucrs/DisasterSimulator/wiki/Agents#deliver_virtual)
 - [**search_social_asset**](https://github.com/smart-pucrs/DisasterSimulator/wiki/Agents#search_social_asset)
 - [**get_social_asset**](https://github.com/smart-pucrs/DisasterSimulator/wiki/Agents#get_social_asset)
+- [**charge**](https://github.com/smart-pucrs/DisasterSimulator/wiki/Agents#charge)
 
 ### pass
 This action does nothing. Its can be used for wait a flood starts.
