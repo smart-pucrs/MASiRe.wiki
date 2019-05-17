@@ -2,7 +2,7 @@ The API make the communication between the Simulator and the agents using json f
 When the start system is called, you can inform how the API will work. See how in [Simulation parameters](https://github.com/smart-pucrs/DisasterSimulator/wiki/Simulation-parameters).
 
 ### Topics:
-- **[Communication with API](https://github.com/smart-pucrs/DisasterSimulator/wiki/API#communicating-with-api):**
+- **[Communicating with API](https://github.com/smart-pucrs/DisasterSimulator/wiki/API#communicating-with-api):**
     - **[Commands](https://github.com/smart-pucrs/DisasterSimulator/wiki/API#commands):**
         - [connect_agent](https://github.com/smart-pucrs/DisasterSimulator/wiki/API#connect_agent-)
         - [validate_agent](https://github.com/smart-pucrs/DisasterSimulator/wiki/API#validate_agent)
