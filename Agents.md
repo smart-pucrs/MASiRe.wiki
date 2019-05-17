@@ -1,5 +1,5 @@
 ## Agent Structure
-The agent contains this format:
+The agent structure contains this format:
 
 ```
    {
@@ -55,6 +55,17 @@ When the agent is connected in the simulation, a role is attributed for him, ran
 
 The features of each role is defined in the simulator configuration file, see more in [Configuring the Simulator]().
 ## Actions
+The Actions available in the current version of the simulator are:
+- **pass**
+- **move**
+- **photograph**
+- **rescue_victim**
+- **analyze_photo**
+- **collect_water**
+- **deliver_physical**
+- **deliver_virtual**
+- **search_social_asset**
+- **get_social_asset**
 
 ### pass
 This action does nothing. Its can be used for wait a flood starts.
