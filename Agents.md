@@ -60,7 +60,7 @@ When the agent is connected in the simulation, a role is attributed for him, ran
 | Drone | Cannot carry a social asset |
 | Boat | Cannot move in a area out of flood radius |
 
-The features of each role is defined in the simulator configuration file, see more in [Configuring the Simulator]().
+The features of each role is defined in the simulator configuration file, see more in [Simulation parameters](https://github.com/smart-pucrs/DisasterSimulator/wiki/Simulation-parameters).
 ## Actions
 The Actions available in the current version of the simulator are:
 - [**pass**](https://github.com/smart-pucrs/DisasterSimulator/wiki/Agents#pass)
