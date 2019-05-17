@@ -2,13 +2,13 @@ The API make the communication between the Simulator and the agents using json f
 When the start system is called, you can inform how the API will work. See how in [Simulation parameters](https://github.com/smart-pucrs/DisasterSimulator/wiki/Simulation-parameters).
 
 ### Topics:
-- **[Communicating with API](https://github.com/smart-pucrs/DisasterSimulator/wiki/API#communicating-with-api):**
-    - **[Commands](https://github.com/smart-pucrs/DisasterSimulator/wiki/API#commands):**
-        - [connect_agent](https://github.com/smart-pucrs/DisasterSimulator/wiki/API#connect_agent-)
-        - [validate_agent](https://github.com/smart-pucrs/DisasterSimulator/wiki/API#validate_agent)
-        - [send_job](https://github.com/smart-pucrs/DisasterSimulator/wiki/API#send_job)
-        - [get_job](https://github.com/smart-pucrs/DisasterSimulator/wiki/API#get_job)
-        - [time_ended](https://github.com/smart-pucrs/DisasterSimulator/wiki/API#time_ended)
+- [**Communicating with API:**](https://github.com/smart-pucrs/DisasterSimulator/wiki/API#communicating-with-api)
+    - [**Commands:**](https://github.com/smart-pucrs/DisasterSimulator/wiki/API#commands)
+        - [**connect_agent**](https://github.com/smart-pucrs/DisasterSimulator/wiki/API#connect_agent-)
+        - [**validate_agent**](https://github.com/smart-pucrs/DisasterSimulator/wiki/API#validate_agent)
+        - [**send_job**](https://github.com/smart-pucrs/DisasterSimulator/wiki/API#send_job)
+        - [**get_job**](https://github.com/smart-pucrs/DisasterSimulator/wiki/API#get_job)
+        - [**time_ended**](https://github.com/smart-pucrs/DisasterSimulator/wiki/API#time_ended)
 
 # Communicating with API
 The communication between the agent and API is made with json files. To send commands to API, use this URL:
