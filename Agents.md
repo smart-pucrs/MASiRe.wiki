@@ -1,7 +1,7 @@
 This page contains the information about the agent and how it operates in the simulation environment.
 ## Topics
 
-- [**Agent Structure**](https://github.com/smart-pucrs/DisasterSimulator/wiki/Agents#AgentStructure)
+- [**Agent Structure**](https://github.com/smart-pucrs/DisasterSimulator/wiki/Agents#agent-structure)
 - [**Roles**](https://github.com/smart-pucrs/DisasterSimulator/wiki/Agents#Roles)
 - [**Actions**](https://github.com/smart-pucrs/DisasterSimulator/wiki/Agents#Actions)
 
