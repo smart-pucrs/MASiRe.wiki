@@ -22,9 +22,9 @@ Move the agent on the map. As parameters, requires a list with the latitude and 
 This action can throw a error.
 
 | Error |
-|:---:|
-| Failed_wrong_param |
-| Failed_insufficient_battery |
+|:---|
+| [Failed_wrong_param](https://github.com/smart-pucrs/DisasterSimulator/wiki/Agents#errors) |
+| [Failed_insufficient_battery](https://github.com/smart-pucrs/DisasterSimulator/wiki/Agents#errors) |
 
 ### photograph
 Take a photo of a flood area.
@@ -36,36 +36,36 @@ Take a photo of a flood area.
 This action can throw a error.
 
 | Error |
-| :---: |
-| Failed_wrong_param |
-| Failed_location |
+| :--- |
+| [Failed_wrong_param](https://github.com/smart-pucrs/DisasterSimulator/wiki/Agents#errors) |
+| [Failed_location](https://github.com/smart-pucrs/DisasterSimulator/wiki/Agents#errors) |
 
 ### rescue_victim
 Get a victim in the current location. The victim is inserted in the physical storage of the agent.
 This action can throw a error.
 
 | Error |
-|:---:|
-| Failed_wrong_param | 
-| Failed_location |
+|:---|
+| [Failed_wrong_param](https://github.com/smart-pucrs/DisasterSimulator/wiki/Agents#errors) | 
+| [Failed_location](https://github.com/smart-pucrs/DisasterSimulator/wiki/Agents#errors) |
 
 ### analyze_photo
 Analyze all photos in the virtual storage of the agent. If the photo have a victim, she becomes known.
 This action can throw a error.
 
 | Error |
-| :---: |
-| Failed_wrong_param |
-| Failed_item_amount |
+| :--- |
+| [Failed_wrong_param](https://github.com/smart-pucrs/DisasterSimulator/wiki/Agents#errors) |
+| [Failed_item_amount](https://github.com/smart-pucrs/DisasterSimulator/wiki/Agents#errors) |
 
 ### collect_water
 Collect a sample water in the current location.
 This action can throw a error.
 
 | Error |
-|:---:|
-| Failed_wrong_param |
-| Failed_location | 
+|:---|
+| [Failed_wrong_param](https://github.com/smart-pucrs/DisasterSimulator/wiki/Agents#errors) |
+| [Failed_location](https://github.com/smart-pucrs/DisasterSimulator/wiki/Agents#errors) | 
 
 ### deliver_physical
     
@@ -77,23 +77,23 @@ This action can throw a error.
 This action can throw a error.
 
 | Error |
-|:---:|
-| Failed_wrong_param |
-| Failed_location |
-| Failed_item_amount |
-| Failed_unknown_item |
-| Failed_invalid_kind |
+|:---|
+| [Failed_wrong_param](https://github.com/smart-pucrs/DisasterSimulator/wiki/Agents#errors) |
+| [Failed_location](https://github.com/smart-pucrs/DisasterSimulator/wiki/Agents#errors) |
+| [Failed_item_amount](https://github.com/smart-pucrs/DisasterSimulator/wiki/Agents#errors) |
+| [Failed_unknown_item](https://github.com/smart-pucrs/DisasterSimulator/wiki/Agents#errors) |
+| [Failed_invalid_kind](https://github.com/smart-pucrs/DisasterSimulator/wiki/Agents#errors) |
 
 ### Errors
 
 | Error | Meaning |
-|:---:|:---:|
-| Failed_wrong_param |
-| Failed_location |
-| Failed_item_amount |
-| Failed_unknown_item |
-| Failed_invalid_kind |
-| Failed_unknown_facility |
-| Failed_no_route |
-| Failed_capacity |
-| Failed_no_social_asset |
+|:---|:---:|
+| Failed_wrong_param | The parameters given do not match with the requirements action |
+| Failed_location | The current location does not have the event requires |
+| Failed_item_amount | The amount informed is not compatible with the item amount |
+| Failed_unknown_item | The agent does not have the item informed |
+| Failed_invalid_kind | The item kind informed does not exits |
+| Failed_unknown_facility | The facility informed does not exits |
+| Failed_no_route | The destination does not have a valid route |
+| Failed_capacity | The agent's capacity has reached the limit |
+| Failed_no_social_asset | The social asset informed was not found |
