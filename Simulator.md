@@ -1,3 +1,9 @@
+## Topics
+
+- [**How the simulation works**](https://github.com/smart-pucrs/DisasterSimulator/wiki/Simulator#how-the-simulation-works)
+- [**Events**](https://github.com/smart-pucrs/DisasterSimulator/wiki/Simulator#Events)
+- [**Actions**](https://github.com/smart-pucrs/DisasterSimulator/wiki/Simulator#Actions)
+
 ## How the simulation works
 
 First of all, the simulation need to be initialized. The configuration file is passed to the World object in the Simulation to process.
@@ -14,22 +20,75 @@ The simulation have, in the current version, the events listed below:
 
 - [**Flood**](https://github.com/smart-pucrs/DisasterSimulator/wiki/Simulator#flood)
 - [**Victim**](https://github.com/smart-pucrs/DisasterSimulator/wiki/Simulator#victim)
-- [**Photo**] (https://github.com/smart-pucrs/DisasterSimulator/wiki/Simulator#photo)
+- [**Photo**](https://github.com/smart-pucrs/DisasterSimulator/wiki/Simulator#photo)
 - [**Water sample**](https://github.com/smart-pucrs/DisasterSimulator/wiki/Simulator#water-sample)
 
 ### Flood
 The Flood is the main event of the simulation because is responsible to generate the victims,photos and samples water. When a Flood is create, a list of nodes is put as his attribute, defining that area as flood area.
 Only boats and drone can move in a flood area.
+A flood have this format:
+
+```
+     {
+              "active": true,
+              "dimensions": {
+                  "coord": [
+                      -30.1098256,
+                      -51.2115133
+                  ],
+                  "radius": 0.11488385818638981,
+                  "shape": "circle"
+              },
+              "type": "flood"
+      }
+```
 
 ### Victim
 The victims is create when a flood or photo is create. They have a life time and size generate randomly by the configuration file.
+A victim have this format:
+
+```
+      {
+              "lifetime": 18,
+              "location": [
+                   -30.1112706,
+                   -51.2130629
+              ],
+              "size": 5,
+              "type": "victim"
+       }
+```
 
 ### Photo
 Created when a flood begins, it have a list of victims what can only be visible if a agent analyzes it. 
+A photo have this format:
+
+```
+       {
+              "location": [
+                   -30.110234,
+                   -51.2119344
+              ],
+              "size": 3,
+              "type": "photo",
+              "victims": []
+        }
+```
 
 ### Water sample
 Created when a flood begins, can be collected by the agent and deliver to the CDM.
+A water sample have this format:
 
+```
+        {
+              "location": [
+                   -30.1103825,
+                   -51.2120283
+              ],
+              "size": 4,
+              "type": "water_sample"
+         }
+```
 
 ## Actions
 The Actions available in the current version of the simulator are:
