@@ -84,6 +84,8 @@ This action can throw a error.
 | Failed_unknown_item |
 | Failed_invalid_kind |
 
+### Errors
+
 | Error | Meaning |
 |:---:|:---:|
 | Failed_wrong_param |
