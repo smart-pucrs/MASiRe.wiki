@@ -89,3 +89,11 @@ A water sample have this format:
          }
 ```
 
+### Social assets
+
+Social assets are agents who enter during the simulation to assist the original agents. The simulation generates all the social assets that are available during its execution. When an agent searches for any assets within a given radius, all that are within the area and available at that step are returned.
+If the agent who searched for the assets is interested in someone, a call is made for him to enter the simulation. When a social asset enters the simulation, it becomes an agent, containing the same characteristics as the originals, and can perform the same actions.
+
+```
+not implemented yet
+```
