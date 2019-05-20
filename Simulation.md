@@ -21,6 +21,7 @@ The simulation have, in the current version, the events listed below:
 - [**Victim**](https://github.com/smart-pucrs/DisasterSimulator/wiki/Simulation#victim)
 - [**Photo**](https://github.com/smart-pucrs/DisasterSimulator/wiki/Simulation#photo)
 - [**Water sample**](https://github.com/smart-pucrs/DisasterSimulator/wiki/Simulation#water-sample)
+- [**Social Assets**](https://github.com/smart-pucrs/DisasterSimulator/wiki/Simulation#social-assets)
 
 ### Flood
 The Flood is the main event of the simulation because is responsible to generate the victims,photos and samples water. When a Flood is create, a list of nodes is put as his attribute, defining that area as flood area.
