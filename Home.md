@@ -2,6 +2,16 @@
 
 This is the source code of the Disaster Simulator for Multi-Agent System, currently supporting flooding environments. This simulator is inspired by the [Multi-Agent Programming Contest (MAPC)](https://multiagentcontest.org/2018/) and was initially developed by a team of students of [AGES](http://www.ages.pucrs.br/) at PUCRS.
 
+## Run Simulation
+
+To run the simulation, do the following steps:
+
+- [**Setting environment**]
+- Type ```python3 start_system.py -conf <file-configuration>``` in the project root
+  - if you don't have a configuration file, use the default config `files/config.json`
+- Send command
+  - [Command list]
+
 ## How it works
 
 The simulation work in two layers, the API and the Simulator. The API layer, responsible to get the agents information, validating, send for the simulation and send back to the agent, when he call.
