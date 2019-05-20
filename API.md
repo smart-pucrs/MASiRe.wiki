@@ -80,6 +80,33 @@ After connect the agent with the Simulator, the API return the initial perceptio
 ```
 - **agent_connected:** "true" if the agent was connected, otherwise "false".
 - **info:** The initial perceptions of the simulation if the agent connected, otherwise a empty dictionary.
+
+```
+        "agent": {agent structure},
+                "initial_percepts": [
+                    {
+                        "centerLat": -30.110815,
+                        "centerLon": -51.21199,
+                        "id": "2018-SampleSimulation",
+                        "map": "files/map.osm",
+                        "maxLat": -30.10862,
+                        "maxLon": -51.2076,
+                        "minLat": -30.11301,
+                        "minLon": -51.21638,
+                        "proximity": 0.00005
+                    },
+                    {
+                        "flood": {flood info},
+                        "photos": [photos...],
+                        "victims": [victims...],
+                        "water_samples": [water_samples...]
+                    }
+                ]
+            },
+            "message": "Validated agent",
+            "time": 2.167011260986328
+```
+
 - **time:** The time left until the simulation start to process the steps if agent connected, otherwise the value "0".
 - **Messages:**
     - **"Token is not a string":** The token sent is not a string.
