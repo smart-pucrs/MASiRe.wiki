@@ -4,5 +4,5 @@ This is the source code of the Disaster Simulator for Multi-Agent Sysmte, curren
 
 ## How it works
 
-The simulation work in layers. The API layers, responsible to get the agents information, validating, send to simulation and send back to the agent, when his ask.
+The simulation work in two layers, the API and the Simulator. The API layers, responsible to get the agents information, validating, send to simulation and send back to the agent, when he call.
 The simulation layer is responsible to process this action, changing its internal attributes and the agents attributes.
