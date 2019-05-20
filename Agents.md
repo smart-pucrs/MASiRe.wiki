@@ -180,28 +180,16 @@ This action can throw a error.
 | [Failed_invalid_kind](https://github.com/smart-pucrs/DisasterSimulator/wiki/Agents#errors) |
 
 ### search_social_asset
-This action search a social asset closes to the agent. If founded, the social asset is inserted in the physical storage.
 
-| Parameters | Type | Meaning |
-|:---:|:---:|:---:|
-| [ profession ] | [ String ] | The profession of social asset to search |
-
-This action can throw a error.
-
-| Error |
-| :--- |
-| [Failed_wrong_param](https://github.com/smart-pucrs/DisasterSimulator/wiki/Agents#errors) |
-| [Failed_no_social_asset](https://github.com/smart-pucrs/DisasterSimulator/wiki/Agents#errors) |
+```
+not implemented yet
+```
 
 ### get_social_asset
 
-This action can throw a error.
-
-| Error |
-| :--- |
-| [Failed_wrong_param](https://github.com/smart-pucrs/DisasterSimulator/wiki/Agents#errors) |
-| [Failed_invalid_kind](https://github.com/smart-pucrs/DisasterSimulator/wiki/Agents#errors) |
-| [Failed_no_social_asset](https://github.com/smart-pucrs/DisasterSimulator/wiki/Agents#errors) |
+```
+not implemented yet
+```
 
 ### charge
 This action fully charges the agent battery. Can only be called in the CDM.
