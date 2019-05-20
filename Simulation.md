@@ -1,7 +1,7 @@
 ## Topics
 
-- [**How the simulation works**](https://github.com/smart-pucrs/DisasterSimulator/wiki/Simulator#how-the-simulation-works)
-- [**Events**](https://github.com/smart-pucrs/DisasterSimulator/wiki/Simulator#Events)
+- [**How the simulation works**](https://github.com/smart-pucrs/DisasterSimulator/wiki/Simulation#how-the-simulation-works)
+- [**Events**](https://github.com/smart-pucrs/DisasterSimulator/wiki/Simulation#Events)
 
 ## How the simulation works
 
@@ -17,10 +17,10 @@ When API send the jobs to process, the Simulator take every action and handle on
 
 The simulation have, in the current version, the events listed below:
 
-- [**Flood**](https://github.com/smart-pucrs/DisasterSimulator/wiki/Simulator#flood)
-- [**Victim**](https://github.com/smart-pucrs/DisasterSimulator/wiki/Simulator#victim)
-- [**Photo**](https://github.com/smart-pucrs/DisasterSimulator/wiki/Simulator#photo)
-- [**Water sample**](https://github.com/smart-pucrs/DisasterSimulator/wiki/Simulator#water-sample)
+- [**Flood**](https://github.com/smart-pucrs/DisasterSimulator/wiki/Simulation#flood)
+- [**Victim**](https://github.com/smart-pucrs/DisasterSimulator/wiki/Simulation#victim)
+- [**Photo**](https://github.com/smart-pucrs/DisasterSimulator/wiki/Simulation#photo)
+- [**Water sample**](https://github.com/smart-pucrs/DisasterSimulator/wiki/Simulation#water-sample)
 
 ### Flood
 The Flood is the main event of the simulation because is responsible to generate the victims,photos and samples water. When a Flood is create, a list of nodes is put as his attribute, defining that area as flood area.
