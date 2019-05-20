@@ -1,5 +1,5 @@
 The API make the communication between the Simulator and the agents using json files.
-When the start system is called, you can inform how the API will work. See how in [Simulation parameters](https://github.com/smart-pucrs/DisasterSimulator/wiki/Simulation-parameters).
+When the ```start_system.py``` is called, you can inform how the API will work. See how in [Simulation parameters](https://github.com/smart-pucrs/DisasterSimulator/wiki/Simulation-parameters).
 
 ### Topics:
 - [**How this works:**](https://github.com/smart-pucrs/DisasterSimulator/wiki/API#how-this-works)
