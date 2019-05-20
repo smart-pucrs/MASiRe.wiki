@@ -103,8 +103,7 @@ After connect the agent with the Simulator, the API return the initial perceptio
                     }
                 ]
             },
-            "message": "Validated agent",
-            "time": 2.167011260986328
+            ...
 ```
 
 - **time:** The time left until the simulation start to process the steps if agent connected, otherwise the value "0".
