@@ -2,6 +2,7 @@ The API make the communication between the Simulator and the agents using json f
 When the start system is called, you can inform how the API will work. See how in [Simulation parameters](https://github.com/smart-pucrs/DisasterSimulator/wiki/Simulation-parameters).
 
 ### Topics:
+- [**How this works:**](https://github.com/smart-pucrs/DisasterSimulator/wiki/API#how-this-works)
 - [**Communicating with API:**](https://github.com/smart-pucrs/DisasterSimulator/wiki/API#communicating-with-api)
     - [**Commands:**](https://github.com/smart-pucrs/DisasterSimulator/wiki/API#commands)
         - [**connect_agent**](https://github.com/smart-pucrs/DisasterSimulator/wiki/API#connect_agent-)
@@ -9,6 +10,15 @@ When the start system is called, you can inform how the API will work. See how i
         - [**send_job**](https://github.com/smart-pucrs/DisasterSimulator/wiki/API#send_job)
         - [**get_job**](https://github.com/smart-pucrs/DisasterSimulator/wiki/API#get_job)
         - [**time_ended**](https://github.com/smart-pucrs/DisasterSimulator/wiki/API#time_ended)
+
+# How this works
+
+When you execute ```start_system.py```, the API only will be available when the simulation finishes initializing the environment. After this, the agents have a specific time to connect and validate the connection with the API.
+
+Now that the connections are complete, the agents send your jobs, one per step, and the API is adding in a list.
+When the time step ends, all jobs are sent to the simulation to be processed and the result of this jobs is storage. The agent needs to request the action result to the API sending your token.
+
+After all steps are completed. The simulation end and the API return "Simulation ended" for all requests.
 
 # Communicating with API
 The communication between the agent and API is made with json files. To send commands to API, use this URL:
