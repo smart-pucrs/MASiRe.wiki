@@ -10,7 +10,7 @@ To run the simulation, do the following steps:
 - Type ```python3 start_system.py -conf <file-configuration>``` in the project root folder
   - if you don't have a configuration file, use the default config `files/config.json`
 - Send command
-  - [Command list](https://github.com/smart-pucrs/DisasterSimulator/wiki/API#commands)
+  - [**Command list**](https://github.com/smart-pucrs/DisasterSimulator/wiki/API#commands)
 
 ## How it works
 
