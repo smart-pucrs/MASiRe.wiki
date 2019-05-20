@@ -99,7 +99,7 @@ Command to send a job for a specific agent.
        }
 ```
 - **token:** The token given by the API.
-- **action:** A action listed in [Actions](https://github.com/smart-pucrs/DisasterSimulator/wiki/Simulator#Actions).
+- **action:** A action listed in [Actions](https://github.com/smart-pucrs/DisasterSimulator/wiki/Agents#Actions).
 - **parameters:** The parameters of action.
 
 **Return:**
