@@ -18,7 +18,7 @@ When you execute ```start_system.py```, the API only will be available when the 
 Now that the connections are complete, the agents send your jobs, one per step, and the API is adding in a list.
 When the time step ends, all jobs are sent to the simulation to be processed and the result of this jobs is storage. The agent needs to request the action result to the API sending your token.
 
-After all steps are completed. The simulation end and the API return "Simulation ended" for all requests.
+After all steps are completed. The simulation end and the API will inform that the simulation ended for all requests.
 
 # Communicating with API
 The communication between the agent and API is made with json files. To send commands to API, use this URL:
