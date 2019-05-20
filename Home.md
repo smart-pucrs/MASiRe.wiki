@@ -7,7 +7,7 @@ This is the source code of the Disaster Simulator for Multi-Agent System, curren
 To run the simulation, do the following steps:
 
 - [**Setting environment**](https://github.com/smart-pucrs/DisasterSimulator/wiki/Setting-environment)
-- Type ```python3 start_system.py -conf <file-configuration>``` in the project root
+- Type ```python3 start_system.py -conf <file-configuration>``` in the project root folder
   - if you don't have a configuration file, use the default config `files/config.json`
 - Send command
   - [Command list](https://github.com/smart-pucrs/DisasterSimulator/wiki/API#commands)
