@@ -32,7 +32,7 @@ After sent a command, a json file is sent back to the agent informing the agent'
 
 ## Commands:
 ### connect_agent :
-First command to connect to server. This command can only be sent until the API wait time expires.Return a string containing the token agent.
+First command to connect to server. This command can only be sent until the API wait time expires.
 
 **Type:** POST
 ```
@@ -99,8 +99,8 @@ Command to send a job for a specific agent.
        }
 ```
 - **token:** The token given by the API.
-- **action:** A action listed in [Actions].
-- **parameters:** The parameters of action. See the parameters actions in [Actions](https://github.com/smart-pucrs/DisasterSimulator/wiki/Simulator#actions)
+- **action:** A action listed in [Actions](https://github.com/smart-pucrs/DisasterSimulator/wiki/Simulator#Actions).
+- **parameters:** The parameters of action.
 
 **Return:**
 After add the job, the API return a notification of the process.
@@ -111,7 +111,7 @@ After add the job, the API return a notification of the process.
               "message": String
         }
 ```
-- **job_delivered:** "true" if the job was sent.
+- **job_delivered:** "true" if the job was sent, otherwise "false".
 - **time:** The time left until the simulation start to process the new step if the job was sent, otherwise the value "0".
 - **Messages:**
     - **"Simulation already finished":** The simulator already finished.
@@ -135,6 +135,33 @@ Command to get a result job of the last step process by the simulator.
         }
 ```
 - **simulation_state:** A dictionary containing the result of the action agent(**"action_results"**), the current and pending event of the simulator(**"current_event"** and **"pending_event"**).
+```
+        "simulation_state": {
+                "action_results": {
+                    agent Structure,
+                "events": {
+                    "current_event": {
+                        "flood": {...},
+                        "photos": [
+                            {photo1, photo2, ...}
+                        ],
+                        "victims": [
+                            {victim1, victim2, ...}
+                        ],
+                        "water_samples": [
+                            {water_sample1, water_sample2, ...}
+                        ]
+                    },
+                    "pending_events": [
+                        [],
+                        [],
+                        [],
+                        [],
+                        []
+                    ]
+                }
+            }
+```
 - **response:** "true" if nothing wrong occurred, otherwise "false".
 - **Messages:**
     - **"Simulation already finished":** The simulator already finished.
