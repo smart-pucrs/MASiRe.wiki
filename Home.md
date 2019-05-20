@@ -6,3 +6,7 @@ This is the source code of the Disaster Simulator for Multi-Agent Sysmte, curren
 
 The simulation work in two layers, the API and the Simulator. The API layers, responsible to get the agents information, validating, send to simulation and send back to the agent, when he call.
 The simulation layer is responsible to process this action, changing its internal attributes and the agents attributes.
+
+See everything else exposed in:
+- [**API**](https://github.com/smart-pucrs/DisasterSimulator/wiki/API)
+- [**Simulator**](https://github.com/smart-pucrs/DisasterSimulator/wiki/Simulator)
