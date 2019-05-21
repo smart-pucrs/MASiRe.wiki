@@ -101,7 +101,7 @@ This action can throw a error.
 | [Failed_insufficient_battery](https://github.com/smart-pucrs/DisasterSimulator/wiki/Agents#errors) |
 
 ### photograph
-Take a photo of a flood area.
+Take a photo of a flood area. This photo will be add in the virtual vector of the agent. A photo can have victims.
 
 | Parameters | Type | Meaning |
 | :---: | :---: | :---: |
