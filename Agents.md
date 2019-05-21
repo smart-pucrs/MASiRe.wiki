@@ -130,8 +130,7 @@ This action can throw a error.
 | [Failed_location](https://github.com/smart-pucrs/DisasterSimulator/wiki/Agents#errors) |
 
 ### analyze_photo
-Analyze all photos in the virtual storage of the agent. If the photo have a victim, she becomes known.
-This action can throw a error.
+Analyze all photos in the virtual storage of the agent. If the photo have a victim, she is activated.
 
 | Parameters | Type | Meaning |
 | :---: | :---: | :---: |
@@ -146,7 +145,6 @@ This action can throw a error.
 
 ### collect_water
 Collect a sample water in the current location.
-This action can throw a error.
 
 | Parameters | Type | Meaning |
 | :---: | :---: | :---: |
