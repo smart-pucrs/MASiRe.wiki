@@ -118,6 +118,12 @@ This action can throw a error.
 Get a victim in the current location. The victim is inserted in the physical storage of the agent.
 This action can throw a error.
 
+| Parameters | Type | Meaning |
+| :---: | :---: | :---: |
+| [] | empty | Do not receive parameters |
+
+This action can throw a error.
+
 | Error |
 |:---|
 | [Failed_wrong_param](https://github.com/smart-pucrs/DisasterSimulator/wiki/Agents#errors) | 
@@ -127,6 +133,12 @@ This action can throw a error.
 Analyze all photos in the virtual storage of the agent. If the photo have a victim, she becomes known.
 This action can throw a error.
 
+| Parameters | Type | Meaning |
+| :---: | :---: | :---: |
+| [] | empty | Do not receive parameters |
+
+This action can throw a error.
+
 | Error |
 | :--- |
 | [Failed_wrong_param](https://github.com/smart-pucrs/DisasterSimulator/wiki/Agents#errors) |
@@ -134,6 +146,12 @@ This action can throw a error.
 
 ### collect_water
 Collect a sample water in the current location.
+This action can throw a error.
+
+| Parameters | Type | Meaning |
+| :---: | :---: | :---: |
+| [] | empty | Do not receive parameters |
+
 This action can throw a error.
 
 | Error |
@@ -197,7 +215,6 @@ This action fully charges the agent battery. Can only be called in the CDM.
 | Parameters | Type | Meaning |
 | :---: | :---: | :---: |
 | [] | empty | Do not receive parameters |
-
 
 This action can throw a error.
 
