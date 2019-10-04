@@ -15,7 +15,7 @@ To run the simulation, do the following steps:
 ## How it works
 
 The simulation work in two layers, the API and the Simulator. The API layer, responsible to get the agents information, validating, send for the simulation and send back to the agent, when he call.
-The simulation layer is responsible to process this action, changing its internal attributes and the agents attributes.The simulator have a graphic interface that shows what happens in the simulation on your browser, ```127.0.0.1:8000 by default```.
+The simulation layer is responsible to process this action, changing its internal attributes and the agents attributes.The simulator have a graphic interface that shows what happens in the simulation on your browser, ```127.0.0.1:8000``` by default.
 
 See everything in more detail in:
 - [**API**](https://github.com/smart-pucrs/DisasterSimulator/wiki/API)
