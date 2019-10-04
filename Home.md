@@ -20,4 +20,4 @@ The simulation layer is responsible to process this action, changing its interna
 See everything in more detail in:
 - [**API**](https://github.com/smart-pucrs/DisasterSimulator/wiki/API)
 - [**Simulator**](https://github.com/smart-pucrs/DisasterSimulator/wiki/Simulator)
-- [**Graphic Interface**](https://github.com/smart-pucrs/DisasterSimulator/wiki/GraphicInterface)
+- [**Graphic Interface**](https://github.com/smart-pucrs/DisasterSimulator/wiki/Graphic-Interface)
