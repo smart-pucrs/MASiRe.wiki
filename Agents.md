@@ -234,6 +234,7 @@ This action can throw a error.
 Search and list all social assets in the radius given. 
 
 | Parameters | Type | Meaning |
+| :---: | :---: | :---: |
 | [ radius ] | [ Float ] | The radius the the search |
 
 This action can throw a error.
@@ -247,6 +248,7 @@ This action can throw a error.
 Open and wait a social asset connect to the simulation. The social asset must inform the requesting token and the current step in order to validate its connection in the simulation.
 
 | Parameters | Type | Meaning |
+| :---: | :---: | :---: |
 | [ id ] | [ Int ] | The id of the social asset |
 
 This action can throw a error.
