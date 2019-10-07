@@ -2,17 +2,15 @@
 
 - [**Interface**](https://github.com/smart-pucrs/DisasterSimulator/wiki/Graphic-Interface#interface)
 - [**Record a Simulation**](https://github.com/smart-pucrs/DisasterSimulator/wiki/Graphic-Interface#record-simulation)
-  - []
 - [**Replay**](https://github.com/smart-pucrs/DisasterSimulator/wiki/Graphic-Interface#replay)
 
 ### Interface
 All message send from API to Multiagent System also is sent to the monitors connected by Socket.
-All possible messages can be found in ....
+All possible messages can be found in [protocol](https://github.com/smart-pucrs/DisasterSimulator/wiki/Protocol).
 
 - [**Connect a Monitor**](https://github.com/smart-pucrs/DisasterSimulator/wiki/Graphic-Interface#connect-a-monitor)
 - [**Disconnect a Monitor**](https://github.com/smart-pucrs/DisasterSimulator/wiki/Graphic-Interface#disconnect-a-monitor)
 - [**Data Structure**](https://github.com/smart-pucrs/DisasterSimulator/wiki/Graphic-Interface#data-structure)
-
 #### Connect a Monitor
 
 To connect a monitor to the API, you just instantiate a new socket object, binding to the API url, emit a ```'connect monitor'``` event and done.
