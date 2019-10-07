@@ -212,7 +212,7 @@ This action can throw a error.
 Action that allow a agent receive a virtual item from other agent.
 
 | Parameters | Type | Meaning |
-|:---:|:---:|:---:|
+|:-----:|:-----:|:-----:|
 | [ item_type , amount , agent_token] | [ String , Int , String ] | type of the virtual object to receive, the amount and the agent token that will deliver the item |
 | [ item_type , agent_token] | [ String , Int ] | type of the virtual object to deliver and the agent token that will deliver the item |
 
