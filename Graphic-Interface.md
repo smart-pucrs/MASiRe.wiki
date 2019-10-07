@@ -23,7 +23,7 @@ To disconnect a monitor to the API, just emit a ```'disconnect monitor'``` event
 
 #### Data Structure
 
-The API protocol can be found at this link. The data structure of each event is detailed below.
+Every message sent from API is storage in the monitor class, that responsible to managing the current match and step of Graphic Interface. This data is send to html page and handle in javascript.The API protocol can be found at this link. The data structure of each event is detailed below.
 
 ##### Initial percepts:
 
@@ -68,5 +68,27 @@ The API protocol can be found at this link. The data structure of each event is 
    'message': '' if everything is fine, otherwise a string with the error
 }
 ```
+
 ### Record a Simulation
+
+You can record your simulation just typing ```-record True``` after the first command.
+
+Example:
+
+    ```python3 start_system.py <...> -record True <...>```
+
+> <...> can be whatever simulation parameter (-sp, -ap, ect...).
+
+All replays are recorded in the replays folder in the project root directory.
+
 ### Replay
+
+To watch a replay, typing after in the terminal 
+
+    ```python<Version> watch.py -match file_name.txt```
+
+, where <Version> means the version of the Python Interpreter, and will be shown in ```http://127.0.0.1:8000```by default. You can define the port that will host the replay. Just typing
+
+    ```python<Version> watch.py -match file_name.txt -port <Port>```
+
+where ```<PORT>``` is the port chosen.
