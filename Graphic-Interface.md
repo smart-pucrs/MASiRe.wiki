@@ -6,7 +6,7 @@
 
 ### Interface
 All message send from API to Multiagent System also is sent to the monitors connected by Socket.
-All possible messages can be found in [protocol](https://github.com/smart-pucrs/DisasterSimulator/wiki/Protocol).
+All possible messages can be found [here](https://github.com/smart-pucrs/DisasterSimulator/wiki/Protocol).
 
 - [**Connect a Monitor**](https://github.com/smart-pucrs/DisasterSimulator/wiki/Graphic-Interface#connect-a-monitor)
 - [**Disconnect a Monitor**](https://github.com/smart-pucrs/DisasterSimulator/wiki/Graphic-Interface#disconnect-a-monitor)
