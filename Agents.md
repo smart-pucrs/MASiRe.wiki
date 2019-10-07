@@ -270,6 +270,7 @@ This action can throw a error.
 | [Failed_No_Match](https://github.com/smart-pucrs/DisasterSimulator/wiki/Agents#errors) |
 | [Failed_Wrong_Param](https://github.com/smart-pucrs/DisasterSimulator/wiki/Agents#errors) |
 | [Failed_Capacity](https://github.com/smart-pucrs/DisasterSimulator/wiki/Agents#errors) |
+| [Failed_Unknown_Token](https://github.com/smart-pucrs/DisasterSimulator/wiki/Agents#errors) |
 
 ### getCarried
 
@@ -285,6 +286,39 @@ This action can throw a error.
 |:---|
 | [Failed_No_Match](https://github.com/smart-pucrs/DisasterSimulator/wiki/Agents#errors) |
 | [Failed_Wrong_Param](https://github.com/smart-pucrs/DisasterSimulator/wiki/Agents#errors) |
+| [Failed_Unknown_Token](https://github.com/smart-pucrs/DisasterSimulator/wiki/Agents#errors) |
+
+### deliverAgent
+
+Action that allow the agent deliver an agent carried. This action needs to be synchronized with ```deliverRequest``` action.
+
+| Parameters | Type | Meaning |
+| :---: | :---: | :---: |
+| [ token ] | [ String ] | Token of the agent that will be delivered |
+
+This action can throw a error.
+
+| Error |
+|:---|
+| [Failed_No_Match](https://github.com/smart-pucrs/DisasterSimulator/wiki/Agents#errors) |
+| [Failed_Wrong_Param](https://github.com/smart-pucrs/DisasterSimulator/wiki/Agents#errors) |
+| [Failed_Unknown_Token](https://github.com/smart-pucrs/DisasterSimulator/wiki/Agents#errors) |
+
+### deliverRequest
+
+Action that allow the agent be delivered from other agent. This action needs to be synchronized with ```deliverAgent``` action.
+
+| Parameters | Type | Meaning |
+| :---: | :---: | :---: |
+| [ token ] | [ String ] | Token of the agent that will deliver |
+
+This action can throw a error.
+
+| Error |
+|:---|
+| [Failed_No_Match](https://github.com/smart-pucrs/DisasterSimulator/wiki/Agents#errors) |
+| [Failed_Wrong_Param](https://github.com/smart-pucrs/DisasterSimulator/wiki/Agents#errors) |
+| [Failed_Unknown_Token](https://github.com/smart-pucrs/DisasterSimulator/wiki/Agents#errors) |
 
 ### charge
 This action fully charges the agent battery. Can only be called in the CDM.
@@ -313,3 +347,6 @@ This action can throw a error.
 | Failed_no_route | The destination does not have a valid route |
 | Failed_capacity | The agent's capacity has reached the limit |
 | Failed_no_social_asset | The social asset informed was not found |
+| Failed_No_Macth | No action was found to synchronize the the action given |
+| Failed_Capacity | The agent has no capacity enough |
+| Failed_Unknown_Token | The token given don't exists |
