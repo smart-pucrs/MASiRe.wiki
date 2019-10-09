@@ -16,6 +16,16 @@ When the ```start_system.py``` is called, you can inform how the API will work. 
         - [**End**]
         - [**Bye**]
 - [**Data structure**]
+    - [**Agents**]
+        - [**Initial percepts**]
+        - [**Percepts**]
+        - [**End**]
+        - [**Bye**]
+    - [**Graphic Interface**]
+        - [**Initial percepts**]
+        - [**Percepts**]
+        - [**End**]
+        - [**Bye**]
 - [**Connect a Social Asset**]
 
 # How this works
@@ -29,7 +39,7 @@ With all actions, or timeout, the API send the actions for the simulator and wai
 This cycle will repeated until the last step of the simulator. After that, if has another map to be process, the API will send a report for all agents and the initial percepts of the new environment.
 
 # Communicating with API
-The communication between the agent and API is made with json files. To send commands to API, use this URL:
+
 ```
 http://localhost:<api-port>/<command>
 ```
