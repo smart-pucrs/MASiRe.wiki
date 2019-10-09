@@ -2,23 +2,31 @@ The API make the communication between the Simulator and the agents using json f
 When the ```start_system.py``` is called, you can inform how the API will work. See how in [Simulation parameters](https://github.com/smart-pucrs/DisasterSimulator/wiki/Simulation-parameters).
 
 ### Topics:
-- [**How this works:**](https://github.com/smart-pucrs/DisasterSimulator/wiki/API#how-this-works)
-- [**Communicating with API:**](https://github.com/smart-pucrs/DisasterSimulator/wiki/API#communicating-with-api)
-    - [**Commands:**](https://github.com/smart-pucrs/DisasterSimulator/wiki/API#commands)
-        - [**connect_agent**](https://github.com/smart-pucrs/DisasterSimulator/wiki/API#connect_agent-)
-        - [**validate_agent**](https://github.com/smart-pucrs/DisasterSimulator/wiki/API#validate_agent)
-        - [**send_job**](https://github.com/smart-pucrs/DisasterSimulator/wiki/API#send_job)
-        - [**get_job**](https://github.com/smart-pucrs/DisasterSimulator/wiki/API#get_job)
-        - [**time_ended**](https://github.com/smart-pucrs/DisasterSimulator/wiki/API#time_ended)
+- [**How this works:**]
+- [**Communicating with API:**]
+    - [**Commands:**]
+        - [**Connect agent**]
+        - [**Validate agent**]
+        - [**Send action**]
+        - [**Disconnect agent**]
+- [**Socket communication**]
+    - [**Events**]
+        - [**Initial percepts**]
+        - [**Percepts**]
+        - [**End**]
+        - [**Bye**]
+- [**Data structure**]
+- [**Connect a Social Asset**]
 
 # How this works
 
-When you execute ```start_system.py```, the API only will be available when the simulation finishes initializing the environment. After this, the agents have a specific time to connect and validate the connection with the API.
+When you execute ```start_system.py```, the API only will be available when the simulation finishes initializing the environment.After that, the agents have a specific time to connect and validate the connection with the API. When a connection is established, the map and agent initial percepts are sent to the agent connected.
 
-Now that the connections are complete, the agents send your jobs, one per step, and the API is adding in a list.
-When the time step ends, all jobs are sent to the simulation to be processed and the result of this jobs is storage. The agent needs to request the action result to the API sending your token.
+Finishing the connection step, by all agents connected or timeout, the  percepts of environment is sent to all agents e the API wait for all actions or the timeout.
 
-After all steps are completed. The simulation end and the API will inform that the simulation ended for all requests.
+With all actions, or timeout, the API send the actions for the simulator and wait for the result. After receive the result, the API will format the response for all agents and for the graphic interface with the information that this entities needed. 
+
+This cycle will repeated until the last step of the simulator. After that, if has another map to be process, the API will send a report for all agents and the initial percepts of the new environment.
 
 # Communicating with API
 The communication between the agent and API is made with json files. To send commands to API, use this URL:
