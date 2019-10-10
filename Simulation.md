@@ -2,6 +2,7 @@
 
 - [**How the simulation works**](https://github.com/smart-pucrs/DisasterSimulator/wiki/Simulation#how-the-simulation-works)
 - [**Events**](https://github.com/smart-pucrs/DisasterSimulator/wiki/Simulation#Events)
+- [**Role**](https://github.com/smart-pucrs/DisasterSimulator/wiki/Simulation#Role)
 - [**Actions**](https://github.com/smart-pucrs/DisasterSimulator/wiki/Simulation#Actions)
 
 ## How the simulation works
@@ -100,6 +101,17 @@ If the agent who searched for the assets is interested in someone, a call is mad
 ```
 not implemented yet
 ```
+
+## Roles
+When the agent is connected in the simulation, a role is attributed for him, randomly, and create a restriction for his actions.
+
+| Role | Restrictions|
+| :---: | :---: |
+| Car | Cannot move in flood area |
+| Drone | There is no restrictions |
+| Boat | Cannot move in a area out of flood radius |
+
+The features of each role is defined in the simulator configuration file, see more in [Simulation parameters](https://github.com/smart-pucrs/DisasterSimulator/wiki/Simulation-parameters).
 
 ## Actions
 The Actions available in the current version of the simulator are:
