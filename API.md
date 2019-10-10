@@ -7,6 +7,7 @@ When the ```start_system.py``` is called, you can inform how the API will work. 
     - [**Commands:**]
         - [**Connect agent**]
         - [**Validate agent**]
+        - [**Connect a social asset**]
         - [**Send action**]
         - [**Disconnect agent**]
 - [**Socket communication**]
@@ -20,7 +21,6 @@ When the ```start_system.py``` is called, you can inform how the API will work. 
     - [**Percepts**]
     - [**End**]
     - [**Bye**]
-- [**Connect a Social Asset**]
 
 # How this works
 
@@ -34,184 +34,59 @@ This cycle will repeated until the last step of the simulator. After that, if ha
 
 # Communicating with API
 
-```
-http://localhost:<api-port>/<command>
-```
- - **api-port:** Port of API.
- - **command:** A command listed below.
+The API communicates between the agents, the simulator and the graphical interface.
 
-After sent a command, a json file is sent back to the agent informing the agent's situation.
-
-## Commands:
-### connect_agent :
-First command to connect to server. This command can only be sent until the API wait time expires.
-
-**Type:** POST
-```
-       {
-              "name": "example_name",
-              "<attribute>": <data>,
-              ...
-       }
-```
-The minimum required information is the **name** of the agent.
-
-**Return:**
-```
-        {
-              "can_connect": Boolean,
-              "data": String,
-              "message": String
-        }
-```
-- **can_connect:**  "true" if the agent can connect, otherwise "false". 
-- **data:** <token> if the agent connected, otherwise a empty string.
-- **message:**
-    - **"Agent already connected"**: The sent token is already registered in the API.
-    - **"Time is up"**: The period to connect agents already ended.
-    - **"All possible"**: The simulator reached the maximum capacity.
-    - **""**: Nothing wrong occurred.
-
-### validate_agent:
-After connect a agent, the agent needs to validate the token to receive the agent's initial perceptions.
-
-**Type:** POST
-```
-      "<token>"
-``` 
-**Return:**
-
-After connect the agent with the Simulator, the API return the initial perceptions and the duration of each step, all this in the agent_response:
-```
-        {
-              "agent_connected": Boolean,
-              "info": Dictionary,
-              "time": Int,
-              "message": String
-        }
-```
-- **agent_connected:** "true" if the agent was connected, otherwise "false".
-- **info:** The initial perceptions of the simulation if the agent connected, otherwise a empty dictionary.
+## Commands
+### Connect agent
+To connect the agent to  API, send a json object with the format below as a **HTTP** request to ```http://<base-url>:<api-port>/connect_agent```.
 
 ```
-        "agent": {agent structure},
-                "initial_percepts": [
-                    {
-                        "centerLat": -30.110815,
-                        "centerLon": -51.21199,
-                        "id": "2018-SampleSimulation",
-                        "map": "files/map.osm",
-                        "maxLat": -30.10862,
-                        "maxLon": -51.2076,
-                        "minLat": -30.11301,
-                        "minLon": -51.21638,
-                        "proximity": 0.00005
-                    },
-                    {
-                        "flood": {flood info},
-                        "photos": [photos...],
-                        "victims": [victims...],
-                        "water_samples": [water_samples...]
-                    }
-                ]
-            },
-            ...
+{
+	"name": example_name<String>,
+	<Attribute> : <Value> ...
+}
 ```
 
-- **time:** The time left until the simulation start to process the steps if agent connected, otherwise the value "0".
-- **Messages:**
-    - **"Token is not a string":** The token sent is not a string.
-    - **"Token not registered":** The token submitted was not previously registered.
-    - **"Simulation is not online":** The simulator has not started yet.
-    - **"":** Nothing wrong occurred.
+For the connection to succeed, you must enter at least the name of the agent in the json object sent.
+After that, a token will be given to the agent as response. This token will be necessary to make all iterations with the API.
 
-### send_job:
-Command to send a job for a specific agent.
+Now all messages from API to Agent or vice-versa will happens using Socket.
 
-**Type:** POST
-```
-       {
-              "token": String,
-              "action": String,
-              "parameters": List
-       }
-```
-- **token:** The token given by the API.
-- **action:** A action listed in [Actions](https://github.com/smart-pucrs/DisasterSimulator/wiki/Agents#Actions).
-- **parameters:** The parameters of action.
+### Validate agent
 
-**Return:**
-After add the job, the API return a notification of the process.
-```
-        {
-              "job_delivered": Boolean,
-              "time": Int
-              "message": String
-        }
-```
-- **job_delivered:** "true" if the job was sent, otherwise "false".
-- **time:** The time left until the simulation start to process the new step if the job was sent, otherwise the value "0".
-- **Messages:**
-    - **"Simulation already finished":** The simulator already finished.
-    - **"Simulation still receiving connections":** The simulation still receiving connections until the wait time end.
-    - **"Token not registered":** The sent token is not registered in the simulator.
-    - **"The agent has already sent a job":** The agent can only send one job per step.
-    - **"":** Nothing wrong occurred.
-### get_job:
-Command to get a result job of the last step process by the simulator.
+To validate a agent, just emit a event "register_agent" with the token given when the connection was established as string.
 
-**Type:** POST
-```
-    "<token>"
-```
-**Return:**
-```
-        {
-              "simulation_state": Dictionary,
-              "response": Boolean,
-              "message": String
-        }
-```
-- **simulation_state:** A dictionary containing the result of the action agent(**"action_results"**), the current and pending event of the simulator(**"current_event"** and **"pending_event"**).
-```
-        "simulation_state": {
-                "action_results": {
-                    agent Structure,
-                "events": {
-                    "current_event": {
-                        "flood": {...},
-                        "photos": [
-                            {photo1, photo2, ...}
-                        ],
-                        "victims": [
-                            {victim1, victim2, ...}
-                        ],
-                        "water_samples": [
-                            {water_sample1, water_sample2, ...}
-                        ]
-                    },
-                    "pending_events": [
-                        [],
-                        [],
-                        [],
-                        [],
-                        []
-                    ]
-                }
-            }
-```
-- **response:** "true" if nothing wrong occurred, otherwise "false".
-- **Messages:**
-    - **"Simulation already finished":** The simulator already finished.
-    - **"Simulation ended":** The simulation ended.
-    - **"Token not registered":** The sent token is not registered in the simulator.
-    - **"No data from simulation":** The simulation has not processed any steps yet.
-    - **"":** Nothing wrong occurred.
-### time_ended:
-Command to make the simulator process all jobs sent.
+```"Token"```
 
-**Type:** GET
+### Connect Social Asset
 
-**Return:**
+A social asset just can be connected during the simulation steps. To connect the asset, the agent must send a json object with the Token that made the request, the Current step of the simulation and the information of the social asset, like the agent connection phase, as **HTTP** request to ```http://<base-url>:<api-port>/connect_agent```.
 
-The API return a empty string.
+Example: 
+
+```
+{
+       "main_token": token<String>,
+       "step": current_step<Int>,
+       "name": name_of_asset<String>
+}
+```
+
+After that, emit the event ```register_agent``` with the token received. The nexts steps will be the same as a normal agent.
+
+### Send Action
+
+To send a action for the API, emit the event "send_action" with a json object as below.
+
+```
+{
+       "token": token<String>,
+       "action": action<String>,
+       "parameters": [...]           //parameters of the action chosen
+}
+```
+
+To see all actions available  and yours parameters in this this topic. 
+
+### Disconnect agent
+To disconnect a agent, just emit the event "disconnect_agent" with his token and will be done.
