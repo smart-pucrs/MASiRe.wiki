@@ -32,6 +32,7 @@ A flood have this format:
 
 ```
      {
+              "identifier": 0,
               "active": true,
               "dimensions": {
                   "location": {
@@ -51,6 +52,7 @@ A victim have this format:
 
 ```
       {
+              "identifier": 1,
               "lifetime": 18,
               "location": {
                    "lat": -30.1112706,
@@ -67,6 +69,7 @@ A photo have this format:
 
 ```
        {
+              "identifier": 2,
               "location": {
                    "lat": -30.110234,
                    "lon": -51.2119344
@@ -83,6 +86,7 @@ A water sample have this format:
 
 ```
         {
+              "identifier": 3,
               "location": {
                    "lat": -30.1103825,
                    "lon": -51.2120283
@@ -94,7 +98,22 @@ A water sample have this format:
 
 ### Social assets
 
-Social assets are agents who enter during the simulation to assist the original agents. The simulation generates all the social assets that are available during its execution. When an agent searches for any assets within a given radius, all that are within the area and available at that step are returned. 
+Social assets are agents who enter during the simulation to assist the an agents. The simulation generates all the social assets that are available during its execution. An agent can search for all social assets within a specific radius, passed by parameter. After a search, the social assets vector of the agent can have a social asset information like this example above.
+
+```
+{
+       ...,
+       "social_assets": [{
+            "profession": profession<String>,
+            "abilities": [...],
+            "resources": [...],
+            "location": {
+                 "lat": lat<Float>,
+                 "lon": lon<Float>
+            }
+       }]
+}
+```
 
 If the agent who searched for the assets is interested in someone, a call is made for him to enter the simulation. When a social asset enters the simulation, it becomes an agent, containing the same characteristics as the originals, and can perform the same actions.
 
