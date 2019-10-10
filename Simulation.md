@@ -2,7 +2,7 @@
 
 - [**How the simulation works**](https://github.com/smart-pucrs/DisasterSimulator/wiki/Simulation#how-the-simulation-works)
 - [**Events**](https://github.com/smart-pucrs/DisasterSimulator/wiki/Simulation#Events)
-- [**Role**](https://github.com/smart-pucrs/DisasterSimulator/wiki/Simulation#Role)
+- [**Role**](https://github.com/smart-pucrs/DisasterSimulator/wiki/Simulation#Roles)
 - [**Actions**](https://github.com/smart-pucrs/DisasterSimulator/wiki/Simulation#Actions)
 
 ## How the simulation works
