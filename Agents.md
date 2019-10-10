@@ -2,7 +2,6 @@ This page contains the information about the agent and how it operates in the si
 ## Topics
 
 - [**Agent Structure**](https://github.com/smart-pucrs/DisasterSimulator/wiki/Agents#agent-structure)
-- [**Roles**](https://github.com/smart-pucrs/DisasterSimulator/wiki/Agents#Roles)
 
 ## Agent Structure
 The agent structure contains this format:
@@ -34,14 +33,3 @@ The agent structure contains this format:
 ```
 
 When the agent connect with the simulator or a step ends, the API return the perceptions of the simulation in a Dictionary contains the agent status, like the one above.
-
-## Roles
-When the agent is connected in the simulation, a role is attributed for him, randomly, and create a restriction for his actions.
-
-| Role | Restrictions|
-| :---: | :---: |
-| Car | Cannot move in flood area |
-| Drone | There is no restrictions |
-| Boat | Cannot move in a area out of flood radius |
-
-The features of each role is defined in the simulator configuration file, see more in [Simulation parameters](https://github.com/smart-pucrs/DisasterSimulator/wiki/Simulation-parameters).
