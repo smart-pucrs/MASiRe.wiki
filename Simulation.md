@@ -34,10 +34,10 @@ A flood have this format:
      {
               "active": true,
               "dimensions": {
-                  "coord": [
-                      -30.1098256,
-                      -51.2115133
-                  ],
+                  "location": {
+                      "lat": -30.1098256,
+                      "lon": -51.2115133
+                  },
                   "radius": 0.11488385818638981,
                   "shape": "circle"
               },
@@ -52,10 +52,10 @@ A victim have this format:
 ```
       {
               "lifetime": 18,
-              "location": [
-                   -30.1112706,
-                   -51.2130629
-              ],
+              "location": {
+                   "lat": -30.1112706,
+                   "lon": -51.2130629
+              },
               "size": 5,
               "type": "victim"
        }
@@ -67,10 +67,10 @@ A photo have this format:
 
 ```
        {
-              "location": [
-                   -30.110234,
-                   -51.2119344
-              ],
+              "location": {
+                   "lat": -30.110234,
+                   "lon": -51.2119344
+              },
               "size": 3,
               "type": "photo",
               "victims": []
@@ -83,10 +83,10 @@ A water sample have this format:
 
 ```
         {
-              "location": [
-                   -30.1103825,
-                   -51.2120283
-              ],
+              "location": {
+                   "lat": -30.1103825,
+                   "lon": -51.2120283
+              },
               "size": 4,
               "type": "water_sample"
          }
