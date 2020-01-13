@@ -10,6 +10,7 @@ When the ```start_system.py``` is called, you can inform how the API will work. 
         - [**Connect a social asset**](https://github.com/smart-pucrs/DisasterSimulator/wiki/API#connect-social-asset)
         - [**Send action**](https://github.com/smart-pucrs/DisasterSimulator/wiki/API#send-action)
         - [**Disconnect agent**](https://github.com/smart-pucrs/DisasterSimulator/wiki/API#disconnect-agent)
+        - [**Services**](https://github.com/smart-pucrs/DisasterSimulator/wiki/API#Services)
 - [**Socket communication**](https://github.com/smart-pucrs/DisasterSimulator/wiki/API#socket-communication)
     - [**Events**](https://github.com/smart-pucrs/DisasterSimulator/wiki/API#events)
         - [**Initial percepts**](https://github.com/smart-pucrs/DisasterSimulator/wiki/API#initial-percepts)
@@ -91,6 +92,23 @@ To disconnect a agent, just emit the event "disconnect_agent" with his token and
       "token": token<String>
 }
 ```
+### Services
+
+The simulation also provide kinds of services that can be called in every moment of the simulation to help the agent. All services call messages contains what service can access and your parameters.
+
+The current services available are:
+
+#### Route Calculator
+
+This service calculate a route from the initial to target position, considering the speed reduction of the active events. The parameters are:
+
+```
+{
+       "service": "calculate_route",
+       "parameters": [start_lat<float>, start_lon<float>, end_lat<float>, end_lon<float>, agent_abilities<list>, agent_speed<int>]
+}
+```
+
 # Socket communication
 
 For the API/Agents communication, we use socketio which provide a real-time bi-lateral message exchange.
