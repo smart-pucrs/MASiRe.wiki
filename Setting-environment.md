@@ -30,6 +30,7 @@ If you want to know more about the technologies used in this project, see the li
 
 - [Flask](http://flask.pocoo.org/)
 - [Flask-CORS](https://flask-cors.readthedocs.io/en/latest/)
+- [Flask RESTful](https://flask-restful.readthedocs.io/en/latest/)
 - [PyJWT](https://pyjwt.readthedocs.io/en/latest/)
 - [Eventlet](https://pypi.org/project/eventlet/)
 - [Pyroutelib3](https://pypi.org/project/pyroutelib3/)
