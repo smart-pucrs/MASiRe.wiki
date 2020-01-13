@@ -2,20 +2,20 @@ The API make the communication between the Simulator and the agents using json f
 When the ```start_system.py``` is called, you can inform how the API will work. See how in [Simulation parameters](https://github.com/smart-pucrs/DisasterSimulator/wiki/Simulation-parameters).
 
 ### Topics:
-- [**How this works:**]
-- [**Communicating with API:**]
-    - [**Commands:**]
-        - [**Connect agent**]
-        - [**Validate agent**]
-        - [**Connect a social asset**]
-        - [**Send action**]
-        - [**Disconnect agent**]
-- [**Socket communication**]
-    - [**Events**]
-        - [**Initial percepts**]
-        - [**Percepts**]
-        - [**End**]
-        - [**Bye**]
+- [**How this works:**](https://github.com/smart-pucrs/DisasterSimulator/wiki/API#how-this-works)
+- [**Communicating with API:**](https://github.com/smart-pucrs/DisasterSimulator/wiki/API#communicating-with-api)
+    - [**Commands:**](https://github.com/smart-pucrs/DisasterSimulator/wiki/API#commands)
+        - [**Connect agent**](https://github.com/smart-pucrs/DisasterSimulator/wiki/API#connect-agent)
+        - [**Validate agent**](https://github.com/smart-pucrs/DisasterSimulator/wiki/API#validate-agent)
+        - [**Connect a social asset**](https://github.com/smart-pucrs/DisasterSimulator/wiki/API#connect-social-asset)
+        - [**Send action**](https://github.com/smart-pucrs/DisasterSimulator/wiki/API#send-action)
+        - [**Disconnect agent**](https://github.com/smart-pucrs/DisasterSimulator/wiki/API#disconnect-agent)
+- [**Socket communication**](https://github.com/smart-pucrs/DisasterSimulator/wiki/API#socket-communication)
+    - [**Events**](https://github.com/smart-pucrs/DisasterSimulator/wiki/API#events)
+        - [**Initial percepts**](https://github.com/smart-pucrs/DisasterSimulator/wiki/API#initial-percepts)
+        - [**Percepts**](https://github.com/smart-pucrs/DisasterSimulator/wiki/API#percepts)
+        - [**End**](https://github.com/smart-pucrs/DisasterSimulator/wiki/API#end)
+        - [**Bye**](https://github.com/smart-pucrs/DisasterSimulator/wiki/API#bye)
 
 # How this works
 
