@@ -13,22 +13,22 @@ Now, World have a list with all events that will occur during the simulation.
 
 After this, the simulation will wait for process the step, controlled by the API.
 
-When API send the jobs to process, the Simulator take every action and handle one by one, put every result in a list of actions results, formatting to json file and send back to the API.
+When API send the actions to process, the Simulator take every action and handle one by one, put every result in a list of actions results, formatting to json file and send back to the API.
 
 ## Events
 
-The simulation have, in the current version, the events listed below:
+The current events available in the simulation are:
 
-- [**Flood**](https://github.com/smart-pucrs/DisasterSimulator/wiki/Simulation#flood)
+- [**Event**](https://github.com/smart-pucrs/DisasterSimulator/wiki/Simulation#event)
 - [**Victim**](https://github.com/smart-pucrs/DisasterSimulator/wiki/Simulation#victim)
 - [**Photo**](https://github.com/smart-pucrs/DisasterSimulator/wiki/Simulation#photo)
 - [**Water sample**](https://github.com/smart-pucrs/DisasterSimulator/wiki/Simulation#water-sample)
 - [**Social Assets**](https://github.com/smart-pucrs/DisasterSimulator/wiki/Simulation#social-assets)
 
-### Flood
-The Flood is the main event of the simulation because is responsible to generate the victims,photos and samples water. When a Flood is create, a list of nodes is put as his attribute, defining that area as flood area.
-Only boats and drone can move in a flood area.
-A flood have this format:
+### Event
+The simulator work with a generic type of disaster event. In the configuration file, you can set some kind of properties that can be abstracted to real world. Example, you can defined if a event will be propagated along the region of origin, representing a flood disaster, or the speed reduction of that area.
+
+The main event are responsible for generate all others events. A example of a event are:
 
 ```
      {
@@ -42,12 +42,14 @@ A flood have this format:
                   "radius": 0.11488385818638981,
                   "shape": "circle"
               },
-              "type": "flood"
+              "type": "event",
+              "keeped": bool,
+              ...
       }
 ```
 
 ### Victim
-The victims is create when a flood or photo is create. They have a life time and size generate randomly by the configuration file.
+The victims is create when a main event or photo is create. They have a life time and size generate randomly by the configuration file.
 A victim have this format:
 
 ```
@@ -64,7 +66,7 @@ A victim have this format:
 ```
 
 ### Photo
-Created when a flood begins, it have a list of victims what can only be visible if a agent analyzes it. 
+Created when a main event begins, it have a list of victims what can only be visible if a agent analyzes it. 
 A photo have this format:
 
 ```
@@ -81,7 +83,7 @@ A photo have this format:
 ```
 
 ### Water sample
-Created when a flood begins, can be collected by the agent and deliver to the CDM.
+Created when a main event begins, can be collected by the agent and deliver to the CDM.
 A water sample have this format:
 
 ```
@@ -117,18 +119,14 @@ Social assets are agents who enter during the simulation to assist the an agents
 
 If the agent who searched for the assets is interested in someone, a call is made for him to enter the simulation. When a social asset enters the simulation, it becomes an agent, containing the same characteristics as the originals, and can perform the same actions.
 
-```
-not implemented yet
-```
-
 ## Roles
-When the agent is connected in the simulation, a role is attributed for him, randomly, and create a restriction for his actions.
+When the agent is connected in the simulation, a role is attributed for him, randomly.
 
-| Role | Restrictions|
-| :---: | :---: |
-| Car | Cannot move in flood area |
-| Drone | There is no restrictions |
-| Boat | Cannot move in a area out of flood radius |
+| Role |
+| :---: |
+| Car |
+| Drone |
+| Boat |
 
 The features of each role is defined in the simulator configuration file, see more in [Simulation parameters](https://github.com/smart-pucrs/DisasterSimulator/wiki/Simulation-parameters).
 
