@@ -173,6 +173,8 @@ This action can throw a error.
 |:---|
 | [Failed_wrong_param](https://github.com/smart-pucrs/DisasterSimulator/wiki/Agents#errors) |
 | [Failed_insufficient_battery](https://github.com/smart-pucrs/DisasterSimulator/wiki/Agents#errors) |
+| [Failed_unknown_facility](https://github.com/smart-pucrs/DisasterSimulator/wiki/Agents#errors)|
+| [Failed_no_route](https://github.com/smart-pucrs/DisasterSimulator/wiki/Agents#errors)|
 
 ### takePhoto
 Take a photo of a flood area. This photo will be add in the virtual vector of the agent. A photo can have victims.
@@ -248,7 +250,9 @@ This action can throw a error.
 | [Failed_location](https://github.com/smart-pucrs/DisasterSimulator/wiki/Agents#errors) |
 | [Failed_item_amount](https://github.com/smart-pucrs/DisasterSimulator/wiki/Agents#errors) |
 | [Failed_unknown_item](https://github.com/smart-pucrs/DisasterSimulator/wiki/Agents#errors) |
+| [Failed_unknown_token](https://github.com/smart-pucrs/DisasterSimulator/wiki/Agents#errors) |
 | [Failed_invalid_kind](https://github.com/smart-pucrs/DisasterSimulator/wiki/Agents#errors) |
+| [Failed_no_match](https://github.com/smart-pucrs/DisasterSimulator/wiki/Agents#errors) |
 
 ### receivePhysical
 
@@ -268,8 +272,8 @@ This action can throw a error.
 | [Failed_item_amount](https://github.com/smart-pucrs/DisasterSimulator/wiki/Agents#errors) |
 | [Failed_unknown_item](https://github.com/smart-pucrs/DisasterSimulator/wiki/Agents#errors) |
 | [Failed_invalid_kind](https://github.com/smart-pucrs/DisasterSimulator/wiki/Agents#errors) |
-| [Failed_No_Match](https://github.com/smart-pucrs/DisasterSimulator/wiki/Agents#errors) |
-| [Failed_Unknown_Token](https://github.com/smart-pucrs/DisasterSimulator/wiki/Agents#errors) |
+| [Failed_no_Match](https://github.com/smart-pucrs/DisasterSimulator/wiki/Agents#errors) |
+| [Failed_unknown_Token](https://github.com/smart-pucrs/DisasterSimulator/wiki/Agents#errors) |
 
 ### deliver_virtual
 
@@ -288,7 +292,9 @@ This action can throw a error.
 | [Failed_location](https://github.com/smart-pucrs/DisasterSimulator/wiki/Agents#errors) |
 | [Failed_item_amount](https://github.com/smart-pucrs/DisasterSimulator/wiki/Agents#errors) | 
 | [Failed_unknown_item](https://github.com/smart-pucrs/DisasterSimulator/wiki/Agents#errors) |
+| [Failed_unknown_token](https://github.com/smart-pucrs/DisasterSimulator/wiki/Agents#errors) |
 | [Failed_invalid_kind](https://github.com/smart-pucrs/DisasterSimulator/wiki/Agents#errors) |
+| [Failed_no_match](https://github.com/smart-pucrs/DisasterSimulator/wiki/Agents#errors) |
 
 ### receiveVirtual
 
@@ -305,11 +311,11 @@ This action can throw a error.
 |:---|
 | [Failed_wrong_param](https://github.com/smart-pucrs/DisasterSimulator/wiki/Agents#errors) |
 | [Failed_location](https://github.com/smart-pucrs/DisasterSimulator/wiki/Agents#errors) |
-| [Failed_item_amount](https://github.com/smart-pucrs/DisasterSimulator/wiki/Agents#errors) |
+| [Failed_item_amount](https://github.com/smart-pucrs/DisasterSimulator/wiki/Agents#errors) | 
 | [Failed_unknown_item](https://github.com/smart-pucrs/DisasterSimulator/wiki/Agents#errors) |
+| [Failed_unknown_token](https://github.com/smart-pucrs/DisasterSimulator/wiki/Agents#errors) |
 | [Failed_invalid_kind](https://github.com/smart-pucrs/DisasterSimulator/wiki/Agents#errors) |
-| [Failed_No_Match](https://github.com/smart-pucrs/DisasterSimulator/wiki/Agents#errors) |
-| [Failed_Unknown_Token](https://github.com/smart-pucrs/DisasterSimulator/wiki/Agents#errors) |
+| [Failed_no_match](https://github.com/smart-pucrs/DisasterSimulator/wiki/Agents#errors) |
 
 
 ### searchSocialAsset
@@ -338,6 +344,7 @@ This action can throw a error.
 
 | Error |
 |:---|
+| [Failed_wrong_param](https://github.com/smart-pucrs/DisasterSimulator/wiki/Agents#errors) |
 | [Failed_Social_Asset_request](https://github.com/smart-pucrs/DisasterSimulator/wiki/Agents#errors) |
 
 ### carry
@@ -352,10 +359,10 @@ This action can throw a error.
 
 | Error |
 |:---|
-| [Failed_No_Match](https://github.com/smart-pucrs/DisasterSimulator/wiki/Agents#errors) |
-| [Failed_Wrong_Param](https://github.com/smart-pucrs/DisasterSimulator/wiki/Agents#errors) |
-| [Failed_Capacity](https://github.com/smart-pucrs/DisasterSimulator/wiki/Agents#errors) |
-| [Failed_Unknown_Token](https://github.com/smart-pucrs/DisasterSimulator/wiki/Agents#errors) |
+| [Failed_no_match](https://github.com/smart-pucrs/DisasterSimulator/wiki/Agents#errors) |
+| [Failed_wrong_param](https://github.com/smart-pucrs/DisasterSimulator/wiki/Agents#errors) |
+| [Failed_capacity](https://github.com/smart-pucrs/DisasterSimulator/wiki/Agents#errors) |
+| [Failed_unknown_token](https://github.com/smart-pucrs/DisasterSimulator/wiki/Agents#errors) |
 
 ### getCarried
 
@@ -369,9 +376,9 @@ This action can throw a error.
 
 | Error |
 |:---|
-| [Failed_No_Match](https://github.com/smart-pucrs/DisasterSimulator/wiki/Agents#errors) |
-| [Failed_Wrong_Param](https://github.com/smart-pucrs/DisasterSimulator/wiki/Agents#errors) |
-| [Failed_Unknown_Token](https://github.com/smart-pucrs/DisasterSimulator/wiki/Agents#errors) |
+| [Failed_no_match](https://github.com/smart-pucrs/DisasterSimulator/wiki/Agents#errors) |
+| [Failed_wrong_param](https://github.com/smart-pucrs/DisasterSimulator/wiki/Agents#errors) |
+| [Failed_unknown_token](https://github.com/smart-pucrs/DisasterSimulator/wiki/Agents#errors) |
 
 ### deliverAgent
 
@@ -385,9 +392,9 @@ This action can throw a error.
 
 | Error |
 |:---|
-| [Failed_No_Match](https://github.com/smart-pucrs/DisasterSimulator/wiki/Agents#errors) |
-| [Failed_Wrong_Param](https://github.com/smart-pucrs/DisasterSimulator/wiki/Agents#errors) |
-| [Failed_Unknown_Token](https://github.com/smart-pucrs/DisasterSimulator/wiki/Agents#errors) |
+| [Failed_no_match](https://github.com/smart-pucrs/DisasterSimulator/wiki/Agents#errors) |
+| [Failed_wrong_param](https://github.com/smart-pucrs/DisasterSimulator/wiki/Agents#errors) |
+| [Failed_unknown_token](https://github.com/smart-pucrs/DisasterSimulator/wiki/Agents#errors) |
 
 ### deliverRequest
 
@@ -401,9 +408,9 @@ This action can throw a error.
 
 | Error |
 |:---|
-| [Failed_No_Match](https://github.com/smart-pucrs/DisasterSimulator/wiki/Agents#errors) |
-| [Failed_Wrong_Param](https://github.com/smart-pucrs/DisasterSimulator/wiki/Agents#errors) |
-| [Failed_Unknown_Token](https://github.com/smart-pucrs/DisasterSimulator/wiki/Agents#errors) |
+| [Failed_no_match](https://github.com/smart-pucrs/DisasterSimulator/wiki/Agents#errors) |
+| [Failed_wrong_param](https://github.com/smart-pucrs/DisasterSimulator/wiki/Agents#errors) |
+| [Failed_unknown_token](https://github.com/smart-pucrs/DisasterSimulator/wiki/Agents#errors) |
 
 ### charge
 This action fully charges the agent battery. Can only be called in the CDM.
