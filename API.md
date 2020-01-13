@@ -16,11 +16,6 @@ When the ```start_system.py``` is called, you can inform how the API will work. 
         - [**Percepts**]
         - [**End**]
         - [**Bye**]
-- [**Data structure**]
-    - [**Initial percepts**]
-    - [**Percepts**]
-    - [**End**]
-    - [**Bye**]
 
 # How this works
 
@@ -86,7 +81,77 @@ To send a action for the API, emit the event "send_action" with a json object as
 }
 ```
 
-To see all actions available  and yours parameters in this this topic. 
+To see all actions available and yours parameters, go to ..... 
 
 ### Disconnect agent
 To disconnect a agent, just emit the event "disconnect_agent" with his token and will be done.
+
+```
+{
+      "token": token<String>
+}
+```
+# Socket communication
+
+For the API/Agents communication, we use socketio which provide a real-time bi-lateral message exchange.
+All messages are made by a **protocol** defined as:
+
+```
+{
+      "type": type<String>,
+      "attribute": ...,
+      ....
+}
+```
+
+The **type** of message will define which attribute will be passed in the message.
+
+## Events
+
+The API works with four type of messages:
+
+### Initial percepts
+
+Sent after the agent registers, contains all percepts of map and the agent in self that will not change along the simulation, like agent type, agent speed (for now, the simulation dont allow agents upgrades) and map boundaries.
+
+```
+{
+      "type": "initial_percepts",
+      "map_percepts": { ... map attributes ...},
+      "agent_percepts": { ... agents attributes ... }
+}
+```
+
+### Percepts
+
+Sent along the simulation after the simulator process all actions. Contains the agents and the environment percepts.
+
+```
+{
+       "type": "percepts",
+       "agent": { ... agents percepts ... },
+       "environment": { ... environment percepts ... }
+}
+```
+
+### End
+
+Sent after the last step are processed. Contains a report of the agent during the current match, with the total events completed. Also, this message means that the simulation will be restarted, so the agent can reset all your information and wait for the next percepts.
+
+```
+{
+       "type": "end",
+       "report": { ... report itens ...}
+}
+```
+
+### Bye
+
+Sent after the simulation process all matches defined. Contains a report for the agent during all the matches. Also means that the simulation will be finished.
+
+```
+{
+       "type": "bye",
+       "report": { ... report itens ...}
+}
+```
