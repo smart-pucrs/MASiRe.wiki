@@ -1,6 +1,6 @@
 ## Topics
 
-- [**RESTful**]
+- [**RESTful**](https://github.com/smart-pucrs/DisasterSimulator/wiki/Graphic-Interface#restful)
 - [**Interface**](https://github.com/smart-pucrs/DisasterSimulator/wiki/Graphic-Interface#interface)
 - [**Record a Simulation**](https://github.com/smart-pucrs/DisasterSimulator/wiki/Graphic-Interface#record-simulation)
 - [**Replay**](https://github.com/smart-pucrs/DisasterSimulator/wiki/Graphic-Interface#replay)
@@ -12,6 +12,8 @@ The graphic interface is a RESTful application. The API use the POST request to 
 ### Interface
 
 The interface provide actions as: change speed between steps, show information from some entity, change matches and show the simulation parameters.
+
+![Graphic Interface](https://github.com/smart-pucrs/DisasterSimulator/blob/master/docs/gui.png)
 
 ### Record a Simulation
 
