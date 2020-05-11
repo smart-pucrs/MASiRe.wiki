@@ -3,4 +3,4 @@
   * [API](https://github.com/smart-pucrs/MASiRe/wiki/api-run-file)
   * [Monitor](https://github.com/smart-pucrs/MASiRe/wiki/monitor-run-file)
 * **IDE**
-  * [VS Code](https://github.com/smart-pucrs/MASiRe/wiki/ide/VSCode)
+  * [VS Code](https://github.com/smart-pucrs/MASiRe/wiki/VSCode)
