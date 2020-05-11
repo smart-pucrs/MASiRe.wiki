@@ -2,6 +2,8 @@
 
 This is the source code of the Disaster Simulator for Multi-Agent System, currently supporting flooding environments. This simulator is inspired by the [Multi-Agent Programming Contest (MAPC)](https://multiagentcontest.org/2018/) and was initially developed by a team of students of [AGES](http://www.ages.pucrs.br/) at PUCRS.
 
+[[img/masire-screenshot.png]]
+
 ## Run Simulation
 
 To run the simulation, do the following steps:
