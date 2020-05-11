@@ -4,65 +4,65 @@ If use are used to [VS Code](https://code.visualstudio.com/), we recommend some 
 To run the code using tasks, set the following in the _tasks.json_ file:
 
 ```json
-{
-    "python.pythonPath": "venv/bin/python3.6",
-    "command": "${config:python.pythonPath}",
-    "args": [],
-    "tasks":[
-        {
-            "label": "Engine",
-            "args": [
-                "${workspaceRoot}/src/execution/simulation.py",
-                "${workspaceRoot}/config/default_config.json",
-                "<url>",
-                "<engine_port>",
-                "<api_port>",
-                "<should_log>",
-                "<should_load_events>",
-                "<should_write_events>",
-                "<secret>"
-            ],
-            "presentation": {
-                "echo": true,
-                "reveal": "always",
-                "focus": false,
-                "panel": "shared",
-                "showReuseMessage": true,
-                "clear": false
+    {
+        "python.pythonPath": "venv/bin/python3.6",
+        "command": "${config:python.pythonPath}",
+        "args": [],
+        "tasks":[
+            {
+                "label": "Engine",
+                "args": [
+                    "${workspaceRoot}/src/execution/simulation.py",
+                    "${workspaceRoot}/config/default_config.json",
+                    "<url>",
+                    "<engine_port>",
+                    "<api_port>",
+                    "<should_log>",
+                    "<should_load_events>",
+                    "<should_write_events>",
+                    "<secret>"
+                ],
+                "presentation": {
+                    "echo": true,
+                    "reveal": "always",
+                    "focus": false,
+                    "panel": "shared",
+                    "showReuseMessage": true,
+                    "clear": false
+                }
+            },
+            {
+                "label": "API",
+                "args": [
+                    "${workspaceRoot}/src/execution/api.py",
+                    "<url>",
+                    "<api_port>",
+                    "<engine_port>",
+                    "<monitor_port>",
+                    "<step_time>",
+                    "<connection_time>",
+                    "<start_method>",
+                    "<should_log>",
+                    "<social_assets_timeout>",
+                    "<secret>",
+                    "<number_of_agents>"
+                ],
+                "presentation": {
+                    "echo": true,
+                    "reveal": "always",
+                    "focus": false,
+                    "panel": "shared",
+                    "showReuseMessage": true,
+                    "clear": false
+                }
+            },
+            {
+                "label": "MASiRe",
+                "dependsOrder": "parallel",
+                "dependsOn": ["API","Engine"]
             }
-        },
-        {
-            "label": "API",
-            "args": [
-                "${workspaceRoot}/src/execution/api.py",
-                "<url>",
-                "<api_port>",
-                "<engine_port>",
-                "<monitor_port>",
-                "<step_time>",
-                "<connection_time>",
-                "<start_method>",
-                "<should_log>",
-                "<social_assets_timeout>",
-                "<secret>",
-                "<number_of_agents>"
-            ],
-            "presentation": {
-                "echo": true,
-                "reveal": "always",
-                "focus": false,
-                "panel": "shared",
-                "showReuseMessage": true,
-                "clear": false
-            }
-        },
-        {
-            "label": "MASiRe",
-            "dependsOrder": "parallel",
-            "dependsOn": ["API","Engine"]
-        }
-    ]
-}
+        ]
+    }
 ```
 
 ### Testing
