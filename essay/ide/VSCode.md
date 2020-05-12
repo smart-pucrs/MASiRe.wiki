@@ -1,6 +1,6 @@
 If use are used to [VS Code](https://code.visualstudio.com/), we recommend some settings.
 
-### ToC
+### Topics
 - [Running the Code](#running-the-code)
 - [Testing](#testing)
 - [Debugging](#debugging)
