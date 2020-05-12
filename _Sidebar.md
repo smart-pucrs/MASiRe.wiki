@@ -1,3 +1,6 @@
+* **Simulator**
+  * Architecture
+  * Communication Protocol
 * **Scenario**
   * Tasks
   * Actions
