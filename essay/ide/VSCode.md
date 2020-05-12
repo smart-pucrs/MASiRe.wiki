@@ -1,13 +1,11 @@
 If use are used to [VS Code](https://code.visualstudio.com/), we recommend some settings.
 
 ### ToC
-- [Running the Code](#running)
+- [Running the Code](#running-the-code)
 - [Testing](#testing)
 - [Debugging](#debugging)
 
 ---
-
-<a name="running"/>
 
 ### Running the Code
 To run the code using tasks, set the following in the _tasks.json_ file:
@@ -73,7 +71,6 @@ To run the code using tasks, set the following in the _tasks.json_ file:
         ]
     }
 ```
-<a name="testing"/>
 
 ### Testing
 
@@ -88,7 +85,6 @@ Our tests are configured to run using [pytest](https://docs.pytest.org/). At _se
         "python.testing.pytestEnabled": true
     }
 ```
-<a name="debugging"/>
 
 ### Debugging
 
